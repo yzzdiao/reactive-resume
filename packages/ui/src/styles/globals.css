@@ -35,11 +35,12 @@
 	--ink: oklch(0.22 0.01 95); /* #1C1B15 primary text */
 	--ink-2: oklch(0.42 0.01 95); /* #4F4D47 secondary text */
 	--ink-3: oklch(0.53 0.01 95); /* #6D6C65 meta, placeholder (minimum for text) */
-	--accent: oklch(0.5 0.1 150); /* #337344 primary action, selection, focus */
-	--accent-hover: oklch(0.44 0.1 150); /* #206133 */
-	--on-accent: oklch(0.99 0.01 150); /* #F7FEF8 */
-	--accent-soft: oklch(0.94 0.035 150); /* #DCF2DF selected background, proposals */
-	--accent-text: oklch(0.42 0.1 150); /* #195C2E */
+	/* 杨记简历 · 朱砂红主色（原上游为 oklch 150° 绿） */
+	--accent: oklch(0.5 0.15 30); /* #A8372A primary action, selection, focus */
+	--accent-hover: oklch(0.43 0.15 30); /* #902014 */
+	--on-accent: oklch(0.985 0.012 30); /* #FFF7F5 */
+	--accent-soft: oklch(0.94 0.04 30); /* #FFE2DC selected background, proposals */
+	--accent-text: oklch(0.43 0.15 30); /* #902014 */
 	--danger: oklch(0.53 0.17 27); /* #BA3630 */
 	--danger-fill: oklch(0.53 0.17 27); /* the permanent-delete button */
 	--danger-vivid: oklch(0.58 0.17 27); /* #CB473F hover fill on small remove controls */
@@ -103,11 +104,11 @@
 	--ink: oklch(0.95 0.005 95); /* #EFEEEB */
 	--ink-2: oklch(0.79 0.008 95); /* #BCBAB5 */
 	--ink-3: oklch(0.67 0.008 95); /* #979590 */
-	--accent: oklch(0.74 0.12 150); /* #6FC082 */
-	--accent-hover: oklch(0.8 0.12 150); /* #83D494 */
-	--on-accent: oklch(0.18 0.03 150); /* #07150A */
-	--accent-soft: oklch(0.3 0.05 150); /* #1A3520 */
-	--accent-text: oklch(0.82 0.11 150); /* #8FD89E */
+	--accent: oklch(0.72 0.13 32); /* #EA8470 */
+	--accent-hover: oklch(0.78 0.12 32); /* #FA9A87 */
+	--on-accent: oklch(0.18 0.03 32); /* #1D0C09 */
+	--accent-soft: oklch(0.3 0.055 32); /* #45231C */
+	--accent-text: oklch(0.82 0.1 32); /* #FEAC9B */
 	--danger: oklch(0.62 0.17 27); /* #D9544B */
 	--danger-fill: oklch(0.55 0.18 27);
 	--danger-vivid: oklch(0.6 0.17 27); /* #D24D45 */

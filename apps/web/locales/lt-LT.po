@@ -1825,7 +1825,7 @@ msgstr "{stage} · paraiška dar nepateikta"
 
 #: src/features/homepage/header.tsx
 msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, one {Įvertinkite Reactive Resume žvaigžde GitHub, # žvaigždė} few {Įvertinkite Reactive Resume žvaigžde GitHub, # žvaigždės} many {Įvertinkite Reactive Resume žvaigžde GitHub, # žvaigždės} other {Įvertinkite Reactive Resume žvaigžde GitHub, # žvaigždžių}}"
+msgstr "{stars, plural, one {Įvertinkite Yang’s Resume žvaigžde GitHub, # žvaigždė} few {Įvertinkite Yang’s Resume žvaigžde GitHub, # žvaigždės} many {Įvertinkite Yang’s Resume žvaigžde GitHub, # žvaigždės} other {Įvertinkite Yang’s Resume žvaigžde GitHub, # žvaigždžių}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2128,7 +2128,7 @@ msgstr "A priima, o R atmeta sufokusuotą redagavimą. ↑ ir ↓ pereiti tarp r
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "Šio laiško atsarginė kopija. Importuojama atgal į Reactive Resume kaip laišką."
+msgstr "Šio laiško atsarginė kopija. Importuojama atgal į Yang’s Resume kaip laišką."
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2144,7 +2144,7 @@ msgstr "Patogaus ilgio ir telpa viename puslapyje."
 
 #: src/features/resume/share/download-tab.tsx
 msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "Visa atsarginė kopija. Ją galima vėl importuoti į Reactive Resume."
+msgstr "Visa atsarginė kopija. Ją galima vėl importuoti į Yang’s Resume."
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2457,7 +2457,7 @@ msgstr "Apie 90 sekundžių sakant garsiai"
 
 #: src/features/settings/root.tsx
 msgid "About Reactive Resume"
-msgstr "Apie Reactive Resume"
+msgstr "Apie Yang’s Resume"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -6365,7 +6365,7 @@ msgstr "Nepavyko pasiūlyti šių pakeitimų: {0}"
 
 #: src/libs/error-message.ts
 msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "Nepavyko prisijungti prie Reactive Resume. Patikrinkite interneto ryšį ir bandykite dar kartą."
+msgstr "Nepavyko prisijungti prie Yang’s Resume. Patikrinkite interneto ryšį ir bandykite dar kartą."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8168,7 +8168,7 @@ msgstr "Redaguoti interviu…"
 
 #: src/features/ats-checker/checker.tsx
 msgid "Edit it in Reactive Resume"
-msgstr "Redaguokite jį Reactive Resume"
+msgstr "Redaguokite jį Yang’s Resume"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8661,7 +8661,7 @@ msgstr "Lygiai minimumas"
 
 #: src/features/homepage/sections.tsx
 msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "Keiskitės atsiliepimais apie gyvenimo aprašymus, užduokite klausimus ir kartu su bendruomene kurkite Reactive Resume."
+msgstr "Keiskitės atsiliepimais apie gyvenimo aprašymus, užduokite klausimus ir kartu su bendruomene kurkite Yang’s Resume."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9270,7 +9270,7 @@ msgstr "Portalams ir įdarbintojams, kurie prašo Word failo. Paprastesnis maket
 
 #: src/features/auth/email-text.ts
 msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "Saugumo sumetimais naudokite tik nuorodas iš Reactive Resume išsiųstų el. laiškų."
+msgstr "Saugumo sumetimais naudokite tik nuorodas iš Yang’s Resume išsiųstų el. laiškų."
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9348,11 +9348,11 @@ msgstr "Rasta pagal „{0}“ · darbo skelbimas patikrintas {1}"
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Rastos skelbimų nuorodas skaito Reactive Resume ir skaitomosios svetainės."
+msgstr "Rastos skelbimų nuorodas skaito Yang’s Resume ir skaitomosios svetainės."
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Rastos skelbimų nuorodas skaito Reactive Resume ir, prireikus, {reader} bei skaitomosios svetainės. Skaitytojas gali imti mokestį."
+msgstr "Rastos skelbimų nuorodas skaito Yang’s Resume ir, prireikus, {reader} bei skaitomosios svetainės. Skaitytojas gali imti mokestį."
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9632,7 +9632,7 @@ msgstr "Eikite į skydelį"
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
 msgid "Go to Reactive Resume"
-msgstr "Eiti į Reactive Resume"
+msgstr "Eiti į Yang’s Resume"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9648,7 +9648,7 @@ msgstr "Pasirodys adresu {0}, kai paskelbsite."
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
 msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "Sėkmės ten. Reactive Resume lieka nemokama, nes žmonės prisijungia."
+msgstr "Sėkmės ten. Yang’s Resume lieka nemokama, nes žmonės prisijungia."
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10495,7 +10495,7 @@ msgstr "Ar pasiūlyme yra akcijų?"
 
 #: src/features/homepage/faq.tsx
 msgid "Is Reactive Resume really free?"
-msgstr "Ar Reactive Resume tikrai nemokama?"
+msgstr "Ar Yang’s Resume tikrai nemokama?"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11476,11 +11476,11 @@ msgstr "Susiekite faktą, kad galėtumėte praktikuoti šią istoriją"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume (recommended)"
-msgstr "Susieti Reactive Resume (rekomenduojama)"
+msgstr "Susieti Yang’s Resume (rekomenduojama)"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "Susiekite Reactive Resume gyvenimo aprašymą, kad galėtumėte tikrinti atitiktį kiekvienam reikalavimui ir pritaikyti jį."
+msgstr "Susiekite Yang’s Resume gyvenimo aprašymą, kad galėtumėte tikrinti atitiktį kiekvienam reikalavimui ir pritaikyti jį."
 
 #: src/features/resume/editor/write/custom-fields.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11877,11 +11877,11 @@ msgstr "Viešais paversta {0} iš {1}. Laiškai neturi viešos nuorodos, o užra
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume"
-msgstr "Sukurta su Reactive Resume"
+msgstr "Sukurta su Yang’s Resume"
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume, free and open source"
-msgstr "Pagaminta su Reactive Resume, nemokama ir atviro kodo"
+msgstr "Pagaminta su Yang’s Resume, nemokama ir atviro kodo"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -14829,7 +14829,7 @@ msgstr "PDF, JSON ir LinkedIn failai šiame įrenginyje importuojami ir be jo."
 
 #: src/features/homepage/faq.tsx
 msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word (DOCX), Markdown ir JSON. JSON eksportuojamas atgal į bet kurį Reactive Resume, įskaitant tą, kurį priglobiate patys, todėl jūsų duomenys niekada nebus užrakinti."
+msgstr "PDF, Word (DOCX), Markdown ir JSON. JSON eksportuojamas atgal į bet kurį Yang’s Resume, įskaitant tą, kurį priglobiate patys, todėl jūsų duomenys niekada nebus užrakinti."
 
 #: src/features/documents/drop-to-import.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15770,15 +15770,15 @@ msgstr "Re: Vyresnysis produkto dizaineris"
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
 msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgstr "Yang’s Resume {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
 msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume yra atvirojo kodo programa, platinama pagal MIT licenciją. Ją palaiko Amruth Pillai ir bendraautorių bendruomenė, o aukos padengia prieglobos ir kūrimo išlaidas. Mokamo plano nėra."
+msgstr "Yang’s Resume yra atvirojo kodo programa, platinama pagal MIT licenciją. Ją palaiko Amruth Pillai ir bendraautorių bendruomenė, o aukos padengia prieglobos ir kūrimo išlaidas. Mokamo plano nėra."
 
 #: src/features/settings/preferences.tsx
 msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume verčia savanoriai."
+msgstr "Yang’s Resume verčia savanoriai."
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -18579,7 +18579,7 @@ msgstr "Rodyti"
 
 #: src/features/resume/share/share-panel.tsx
 msgid "Show “Made with Reactive Resume”"
-msgstr "Rodyti „Sukurta su Reactive Resume“"
+msgstr "Rodyti „Sukurta su Yang’s Resume“"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -19267,7 +19267,7 @@ msgstr "Standartinės skyrių antraštės"
 
 #: src/features/homepage/header.tsx
 msgid "Star Reactive Resume on GitHub"
-msgstr "Žvaigždė Reactive Resume ant GitHub"
+msgstr "Žvaigždė Yang’s Resume ant GitHub"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20933,7 +20933,7 @@ msgstr "Šis failas nėra įskaitomas paveikslas. Pasirinkite PNG, JPEG, WebP ar
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "Šio tipo failo importuoti negalima. Naudokite PDF, Word, Reactive Resume arba JSON Resume failą arba LinkedIn eksportą (.zip)."
+msgstr "Šio tipo failo importuoti negalima. Naudokite PDF, Word, Yang’s Resume arba JSON Resume failą arba LinkedIn eksportą (.zip)."
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20965,7 +20965,7 @@ msgstr "Tai nėra įprastas gyvenimo aprašymo puslapio dydis."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "Šis JSON nėra Reactive Resume ar JSON Resume failas."
+msgstr "Šis JSON nėra Yang’s Resume ar JSON Resume failas."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21469,7 +21469,7 @@ msgstr "Sekite darbą, į kurį kandidatuojate, ir susiekite išsiųstą gyvenim
 
 #: src/features/applications/components/insights-view.tsx
 msgid "Tracked using Reactive Resume"
-msgstr "Sekama su Reactive Resume"
+msgstr "Sekama su Yang’s Resume"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21737,7 +21737,7 @@ msgstr "Du pasiūlymai, kiekvienas savo valiuta ir mokėjimo laikotarpiu."
 
 #: src/features/auth/layout.tsx
 msgid "Two resumes made with Reactive Resume"
-msgstr "Du gyvenimo aprašymai, sukurti su Reactive Resume"
+msgstr "Du gyvenimo aprašymai, sukurti su Yang’s Resume"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -23493,11 +23493,11 @@ msgstr "Taip. Kiekvienas sekamas darbas gauna savo darbo erdvę: patikrinkite at
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "Taip. Importuokite PDF, LinkedIn duomenų eksportavimą, JSON Resume failą arba Reactive Resume eksportavimą, tada tęskite ten, kur baigėte. Sukūrus dirbtinio intelekto teikėją, Word dokumentai taip pat veikia."
+msgstr "Taip. Importuokite PDF, LinkedIn duomenų eksportavimą, JSON Resume failą arba Yang’s Resume eksportavimą, tada tęskite ten, kur baigėte. Sukūrus dirbtinio intelekto teikėją, Word dokumentai taip pat veikia."
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "Taip. Reactive Resume yra atvirojo kodo MIT License ir pristatomas kaip Docker vaizdas, todėl jis veikia jūsų serveryje su jūsų duomenų baze ir saugykla."
+msgstr "Taip. Yang’s Resume yra atvirojo kodo MIT License ir pristatomas kaip Docker vaizdas, todėl jis veikia jūsų serveryje su jūsų duomenų baze ir saugykla."
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"

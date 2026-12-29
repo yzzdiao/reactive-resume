@@ -3,7 +3,7 @@ import type { CSSProperties } from "react";
 import { t } from "@lingui/core/macro";
 import { useLingui } from "@lingui/react";
 import { Trans } from "@lingui/react/macro";
-import { AppleLogoIcon, GooglePlayLogoIcon } from "@phosphor-icons/react";
+import { PaletteIcon, TargetIcon } from "@phosphor-icons/react";
 import { useEffect, useState } from "react";
 import { templateSchema } from "@reactive-resume/schema/templates";
 import { Icon } from "@reactive-resume/ui/components/icon";
@@ -12,11 +12,10 @@ import { cn } from "@reactive-resume/utils/style";
 import { prefersReducedMotion, SCENE, useLanding } from "./scroll";
 import { useStarCount, useTotals } from "./statistics";
 import { CtaLink, SignInLink, Doodle, labelClass } from "./ui";
+import { BRAND } from "@/components/brand";
 import { RollingNumber } from "@/components/ui/rolling-number";
 import { localeMap } from "@/libs/locale";
 
-const crowdinUrl = "https://crowdin.com/project/reactive-resume";
-const githubUrl = "https://github.com/reactive-resume/reactive-resume";
 // A fresh self-hosted install has a handful of users; a total that small reads as a joke, so it isn't shown.
 const smallestTotalShown = 100;
 
@@ -172,12 +171,7 @@ export function Languages() {
 			</div>
 			<p className="mt-3 flex max-w-[30em] flex-col font-display text-[clamp(17px,1.4vw,21px)] leading-normal text-pretty text-ink-2">
 				<span>{t`Translated into ${languageCount} languages.`}</span>{" "}
-				<a
-					href={crowdinUrl}
-					className="text-accent-text italic underline underline-offset-[3px] transition-colors hover:text-accent-hover"
-				>
-					{t`Help translate it into yours.`}
-				</a>
+				<span className="text-accent-text italic">界面跟着你的语言走，简历跟着你的经历走。</span>
 			</p>
 			<LanguageIndex />
 		</section>
@@ -310,9 +304,9 @@ export function Support() {
 		[t`Tracking`, none],
 	] as const;
 	const doorways: { href: string; label: string }[] = [
-		{ href: crowdinUrl, label: t`Translate the app` },
-		{ href: `${githubUrl}/issues`, label: t`Report a bug` },
-		{ href: "https://docs.rxresu.me/contributing/development", label: t`Contribute code` },
+		{ href: BRAND.siteUrl, label: "去面试靶场练一轮" },
+		{ href: `${BRAND.siteUrl}/resume`, label: "给简历杀个毒" },
+		{ href: BRAND.sourceUrl, label: "本站定制源码" },
 	];
 
 	return (
@@ -356,8 +350,8 @@ export function Support() {
 					<p className="font-ui text-sm leading-normal text-ink-2">
 						{t`Exchange resume feedback, ask questions, and help shape Reactive Resume with the community.`}
 					</p>
-					<a href="https://discord.gg/jSVSJyWd2k" className={cn(doorwayLinkClass, "w-fit")}>
-						{t`Join the Discord community`} <span aria-hidden="true">↗</span>
+					<a href={BRAND.siteUrl} target="_blank" rel="noopener" className={cn(doorwayLinkClass, "w-fit")}>
+						去主站找我 <span aria-hidden="true">↗</span>
 					</a>
 				</div>
 			</div>
@@ -373,7 +367,7 @@ export function Support() {
 					<div className="[transform:translateY(calc((1-clamp(0,var(--p)*1.7-.15,1))*-100%))] drop-shadow-[0_18px_24px_oklch(0.2_0.01_95/.22)] [transition:transform_.4s_linear]">
 						<div className="receipt-paper font-receipt bg-[#fdfcf8] px-[26px] pt-[30px] pb-[46px] text-[14px] leading-[1.75] font-medium text-[oklch(0.25_0.01_95)]">
 							<div className="mb-4 flex flex-col gap-0.5 text-center">
-								<b className="text-[18px] leading-[1.1] font-bold tracking-[-.01em]">REACTIVE RESUME</b>
+								<b className="font-brand text-[20px] leading-[1.1] font-bold tracking-[.12em]">杨记简历</b>
 								<span className="text-[oklch(0.5_0.01_95)]">{t`A free and open-source resume builder`}</span>
 								<span className="text-[oklch(0.5_0.01_95)]">
 									{i18n.date(receiptDate, { day: "2-digit", month: "short", year: "numeric" })}
@@ -392,32 +386,36 @@ export function Support() {
 								<span>{i18n.number(0, { style: "currency", currency: "USD" })}</span>
 							</p>
 							<p className="mt-2.5 border-t-[1.5px] border-dashed border-[oklch(0.7_0.01_95)] pt-3 text-[oklch(0.4_0.01_95)]">
-								{t`Hosting and development are paid for by people like you. Optional tip:`}
+								服务器的钱杨自己出，不接广告、不收订阅。觉得好用，去主站玩一轮就是最好的支持：
 							</p>
 							<div className="mt-2.5 flex flex-col gap-1.5">
 								<a
-									href="https://github.com/sponsors/AmruthPillai"
+									href={BRAND.siteUrl}
+									target="_blank"
+									rel="noopener"
 									className={cn(
 										receiptButtonClass,
 										"bg-[oklch(0.22_0.01_95)] text-white hover:bg-[oklch(0.32_0.01_95)]",
 									)}
 								>
-									GitHub Sponsors
+									去面试靶场
 									<Icon name="arrow-up-right" size={19} />
 								</a>
 								<a
-									href="https://opencollective.com/reactive-resume/donate"
+									href={`${BRAND.siteUrl}/design`}
+									target="_blank"
+									rel="noopener"
 									className={cn(
 										receiptButtonClass,
 										"border border-[oklch(0.82_0.008_95)] text-[oklch(0.22_0.01_95)] hover:bg-[oklch(0.96_0.005_95)]",
 									)}
 								>
-									Open Collective
+									AI 设计作品
 									<Icon name="arrow-up-right" size={19} />
 								</a>
 							</div>
 							<div aria-hidden="true" className="receipt-barcode mx-auto mt-[18px] mb-1.5 h-11 w-[78%]" />
-							<p className="text-center text-[oklch(0.5_0.01_95)]">{t`Thank you for keeping it free.`}</p>
+							<p className="text-center text-[oklch(0.5_0.01_95)]">谢谢你认真对待自己的简历。</p>
 						</div>
 					</div>
 				</div>
@@ -439,16 +437,16 @@ export function Closing() {
 	];
 	const stores = [
 		{
-			name: "App Store",
-			lead: t`Download on the`,
-			href: "https://go.rx.cv/ios",
-			icon: AppleLogoIcon,
+			name: "面试靶场",
+			lead: "写好简历去练一轮",
+			href: BRAND.siteUrl,
+			icon: TargetIcon,
 		},
 		{
-			name: "Google Play",
-			lead: t`Get it on`,
-			href: "https://go.rx.cv/android",
-			icon: GooglePlayLogoIcon,
+			name: "AI 设计作品",
+			lead: "看杨的设计与作品",
+			href: `${BRAND.siteUrl}/design`,
+			icon: PaletteIcon,
 		},
 	];
 
@@ -494,7 +492,7 @@ export function Closing() {
 			<CtaLink size="closing" />
 			<SignInLink />
 			<div className="mt-3 flex flex-col items-center gap-3 border-t border-line pt-7">
-				<p className={cn(labelClass, "text-ink-3")}>{t`Also on mobile`}</p>
+				<p className={cn(labelClass, "text-ink-3")}>杨的其他作品</p>
 				<div className="flex flex-wrap justify-center gap-3">
 					{stores.map((store) => (
 						<a

@@ -1825,7 +1825,7 @@ msgstr "{stage} · դեռ չի կիրառվել"
 
 #: src/features/homepage/header.tsx
 msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, one {Աստղ Reactive Resume GitHub-ում, # աստղ} other {Աստղ Reactive Resume GitHub-ում, # աստղ}}"
+msgstr "{stars, plural, one {Աստղ Yang’s Resume GitHub-ում, # աստղ} other {Աստղ Yang’s Resume GitHub-ում, # աստղ}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2128,7 +2128,7 @@ msgstr "A-ն ընդունում է, իսկ R-ն մերժում է կենտրոն
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "Այս նամակի կրկնօրինակը: Հետ ներմուծվում է Reactive Resume՝ որպես նամակ:"
+msgstr "Այս նամակի կրկնօրինակը: Հետ ներմուծվում է Yang’s Resume՝ որպես նամակ:"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2144,7 +2144,7 @@ msgstr "Հարմարավետ երկարություն, և այն տեղավոր�
 
 #: src/features/resume/share/download-tab.tsx
 msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "Ամբողջական կրկնօրինակում: Հետ ներմուծվում է Reactive Resume:"
+msgstr "Ամբողջական կրկնօրինակում: Հետ ներմուծվում է Yang’s Resume:"
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2457,7 +2457,7 @@ msgstr "Մոտ 90 վայրկյան, երբ խոսվում է"
 
 #: src/features/settings/root.tsx
 msgid "About Reactive Resume"
-msgstr "Reactive Resume-ի մասին"
+msgstr "Yang’s Resume-ի մասին"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -6365,7 +6365,7 @@ msgstr "Չհաջողվեց առաջարկել այս փոփոխությունն�
 
 #: src/libs/error-message.ts
 msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "Չհաջողվեց հասնել Reactive Resume-ին: Ստուգեք ձեր ինտերնետային կապը, ապա նորից փորձեք:"
+msgstr "Չհաջողվեց հասնել Yang’s Resume-ին: Ստուգեք ձեր ինտերնետային կապը, ապա նորից փորձեք:"
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8168,7 +8168,7 @@ msgstr "Խմբագրել հարցազրույցը…"
 
 #: src/features/ats-checker/checker.tsx
 msgid "Edit it in Reactive Resume"
-msgstr "Խմբագրել այն Reactive Resume-ում"
+msgstr "Խմբագրել այն Yang’s Resume-ում"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8661,7 +8661,7 @@ msgstr "Հենց նվազագույնը"
 
 #: src/features/homepage/sections.tsx
 msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "Փոխանակեք ռեզյումեի կարծիքը, հարցեր տվեք և օգնեք Reactive Resume-ին ձևավորել համայնքի հետ:"
+msgstr "Փոխանակեք ռեզյումեի կարծիքը, հարցեր տվեք և օգնեք Yang’s Resume-ին ձևավորել համայնքի հետ:"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9270,7 +9270,7 @@ msgstr "Պորտալների և հավաքագրողների համար, որո�
 
 #: src/features/auth/email-text.ts
 msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "Անվտանգության համար օգտագործեք միայն Reactive Resume-ի կողմից ուղարկված նամակների հղումները:"
+msgstr "Անվտանգության համար օգտագործեք միայն Yang’s Resume-ի կողմից ուղարկված նամակների հղումները:"
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9348,11 +9348,11 @@ msgstr "Գտնվել է «{0}»-ի համար · գրառումը նշված է 
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Գտնված տեղադրման հղումները կարդում են Reactive Resume-ը և ընթերցվող կայքերը:"
+msgstr "Գտնված տեղադրման հղումները կարդում են Yang’s Resume-ը և ընթերցվող կայքերը:"
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Գտնված տեղադրման հղումները կարդում են Reactive Resume-ը, իսկ անհրաժեշտության դեպքում՝ {reader}-ը և ընթերցվող կայքերը: Ընթերցողը կարող է գանձել:"
+msgstr "Գտնված տեղադրման հղումները կարդում են Yang’s Resume-ը, իսկ անհրաժեշտության դեպքում՝ {reader}-ը և ընթերցվող կայքերը: Ընթերցողը կարող է գանձել:"
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9632,7 +9632,7 @@ msgstr "Գնացեք վահանակ"
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
 msgid "Go to Reactive Resume"
-msgstr "Գնալ Reactive Resume"
+msgstr "Գնալ Yang’s Resume"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9648,7 +9648,7 @@ msgstr "Ուղիղ հեռարձակվում է {0}-ին, երբ դուք հրա�
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
 msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "Հաջողություն այնտեղ: Reactive Resume-ը մնում է անվճար, քանի որ մարդիկ մուտք են գործում:"
+msgstr "Հաջողություն այնտեղ: Yang’s Resume-ը մնում է անվճար, քանի որ մարդիկ մուտք են գործում:"
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10495,7 +10495,7 @@ msgstr "Արդյո՞ք սեփական կապիտալն առաջարկի մաս �
 
 #: src/features/homepage/faq.tsx
 msgid "Is Reactive Resume really free?"
-msgstr "Reactive Resume-ն իսկապե՞ս անվճար է:"
+msgstr "Yang’s Resume-ն իսկապե՞ս անվճար է:"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11476,11 +11476,11 @@ msgstr "Կապեք մի փաստ այս պատմությունը մարզելո�
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume (recommended)"
-msgstr "Կապել Reactive Resume-ին (խորհուրդ է տրվում)"
+msgstr "Կապել Yang’s Resume-ին (խորհուրդ է տրվում)"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "Կցեք Reactive Resume-ը՝ յուրաքանչյուր պահանջի և հարմարանքի համար համապատասխանության ստուգում օգտագործելու համար:"
+msgstr "Կցեք Yang’s Resume-ը՝ յուրաքանչյուր պահանջի և հարմարանքի համար համապատասխանության ստուգում օգտագործելու համար:"
 
 #: src/features/resume/editor/write/custom-fields.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11877,11 +11877,11 @@ msgstr "Պատրաստված է {0}-ից {1}-ից: Նամակները չունե
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume"
-msgstr "Պատրաստված է Reactive Resume-ով"
+msgstr "Պատրաստված է Yang’s Resume-ով"
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume, free and open source"
-msgstr "Պատրաստված է Reactive Resume-ով, անվճար և բաց կոդով"
+msgstr "Պատրաստված է Yang’s Resume-ով, անվճար և բաց կոդով"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -14829,7 +14829,7 @@ msgstr "PDF, JSON և LinkedIn ֆայլերը ներմուծվում են այս 
 
 #: src/features/homepage/faq.tsx
 msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word (DOCX), Markdown և JSON: JSON արտահանումը հետ է ներմուծվում ցանկացած Reactive Resume, ներառյալ այն մեկը, որը դուք ինքներդ եք հյուրընկալում, այնպես որ ձեր տվյալները երբեք արգելափակված չեն:"
+msgstr "PDF, Word (DOCX), Markdown և JSON: JSON արտահանումը հետ է ներմուծվում ցանկացած Yang’s Resume, ներառյալ այն մեկը, որը դուք ինքներդ եք հյուրընկալում, այնպես որ ձեր տվյալները երբեք արգելափակված չեն:"
 
 #: src/features/documents/drop-to-import.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15770,15 +15770,15 @@ msgstr "Re: Ապրանքի ավագ դիզայներ"
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
 msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgstr "Yang’s Resume {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
 msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume-ը բաց կոդով ծրագիր է՝ MIT License-ի ներքո: Amruth Pillai-ն և ներդրողների համայնքը ապահովում են դրա աշխատանքը, իսկ նվիրատվությունները ծածկում են հոսթինգի և մշակման ծախսերը: Վճարովի տարբերակ չկա:"
+msgstr "Yang’s Resume-ը բաց կոդով ծրագիր է՝ MIT License-ի ներքո: Amruth Pillai-ն և ներդրողների համայնքը ապահովում են դրա աշխատանքը, իսկ նվիրատվությունները ծածկում են հոսթինգի և մշակման ծախսերը: Վճարովի տարբերակ չկա:"
 
 #: src/features/settings/preferences.tsx
 msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume-ը թարգմանվում է կամավորների կողմից:"
+msgstr "Yang’s Resume-ը թարգմանվում է կամավորների կողմից:"
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -18579,7 +18579,7 @@ msgstr "Ցույց տալ"
 
 #: src/features/resume/share/share-panel.tsx
 msgid "Show “Made with Reactive Resume”"
-msgstr "Ցուցադրել «Պատրաստված է Reactive Resume»-ով"
+msgstr "Ցուցադրել «Պատրաստված է Yang’s Resume»-ով"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -19267,7 +19267,7 @@ msgstr "Ստանդարտ բաժնի վերնագրեր"
 
 #: src/features/homepage/header.tsx
 msgid "Star Reactive Resume on GitHub"
-msgstr "Աստղ Reactive Resume GitHub-ում"
+msgstr "Աստղ Yang’s Resume GitHub-ում"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20933,7 +20933,7 @@ msgstr "Այս ֆայլը ընթեռնելի պատկեր չէ: Ընտրեք PNG
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "Այս ֆայլի տեսակը չի կարող ներմուծվել: Օգտագործեք PDF, Word, Reactive Resume կամ JSON Resume ֆայլ կամ LinkedIn արտահանում (.zip):"
+msgstr "Այս ֆայլի տեսակը չի կարող ներմուծվել: Օգտագործեք PDF, Word, Yang’s Resume կամ JSON Resume ֆայլ կամ LinkedIn արտահանում (.zip):"
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20965,7 +20965,7 @@ msgstr "Սա սովորական ռեզյումեի էջի չափ չէ:"
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "Այս JSON-ը Reactive Resume կամ JSON Resume ֆայլ չէ։"
+msgstr "Այս JSON-ը Yang’s Resume կամ JSON Resume ֆայլ չէ։"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21469,7 +21469,7 @@ msgstr "Հետևեք աշխատանքին, որին դիմում եք և կապ�
 
 #: src/features/applications/components/insights-view.tsx
 msgid "Tracked using Reactive Resume"
-msgstr "Հետևվել է Reactive Resume-ի միջոցով"
+msgstr "Հետևվել է Yang’s Resume-ի միջոցով"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21737,7 +21737,7 @@ msgstr "Երկու առաջարկ՝ յուրաքանչյուրն իր արժու
 
 #: src/features/auth/layout.tsx
 msgid "Two resumes made with Reactive Resume"
-msgstr "Երկու ռեզյումե՝ կազմված Reactive Resume-ով"
+msgstr "Երկու ռեզյումե՝ կազմված Yang’s Resume-ով"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -23493,11 +23493,11 @@ msgstr "Այո: Յուրաքանչյուր աշխատանք, որին հետևո
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "Այո: Ներմուծեք PDF, LinkedIn-ի տվյալների արտահանում, JSON Resume ֆայլ կամ Reactive Resume-ի արտահանում, ապա շարունակեք այնտեղից, որտեղ կանգ էիք առել: AI մատակարար կարգավորելու դեպքում աշխատում են նաև Word փաստաթղթերը:"
+msgstr "Այո: Ներմուծեք PDF, LinkedIn-ի տվյալների արտահանում, JSON Resume ֆայլ կամ Yang’s Resume-ի արտահանում, ապա շարունակեք այնտեղից, որտեղ կանգ էիք առել: AI մատակարար կարգավորելու դեպքում աշխատում են նաև Word փաստաթղթերը:"
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "Այո։ Reactive Resume-ը բաց կոդով է՝ MIT License-ի ներքո, և տրամադրվում է որպես Docker պատկեր, ուստի այն աշխատում է ձեր սեփական սերվերում՝ ձեր սեփական տվյալների բազայով և պահեստով։"
+msgstr "Այո։ Yang’s Resume-ը բաց կոդով է՝ MIT License-ի ներքո, և տրամադրվում է որպես Docker պատկեր, ուստի այն աշխատում է ձեր սեփական սերվերում՝ ձեր սեփական տվյալների բազայով և պահեստով։"
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"

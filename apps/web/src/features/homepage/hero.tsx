@@ -22,7 +22,7 @@ const fragmentKind = {
 };
 
 // The field is dimmed to 78%, so the light pills take a deeper green to keep their text at 4.5:1.
-const pillAccent = "bg-accent-soft text-[oklch(0.36_0.1_150)] dark:text-accent-text";
+const pillAccent = "bg-accent-soft text-[oklch(0.4_0.14_30)] dark:text-accent-text";
 
 /** The four lines of the headline; the footer repeats them. Lines 2 and 4 are highlighted. */
 export const getHeadline = () =>

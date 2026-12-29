@@ -119,7 +119,7 @@ function FeedbackReview({ token, view }: FeedbackReviewProps) {
 				</div>
 				<Link to="/" className="ms-auto flex shrink-0 items-center gap-2 rounded-xs t-caption text-ink-3">
 					<BrandIcon variant="icon" alt="" className="size-[18px]" />
-					<span className="max-sm:sr-only">Reactive Resume</span>
+					<span className="max-sm:sr-only">杨记简历</span>
 				</Link>
 			</header>
 

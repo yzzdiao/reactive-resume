@@ -9,7 +9,7 @@ import { prefersReducedMotion, SCENE, useLanding } from "./scroll";
 import { designSystemBullet, ProfileSummary, Sheet } from "./sheet";
 import { Doodle, labelClass, SceneCaption } from "./ui";
 
-const field = "text-[oklch(0.62_0.08_150)]";
+const field = "text-[oklch(0.62_0.1_30)]";
 
 /**
  * What the Check lens reveals: the page as a parser sees it, fields and sections, flagging the mixed dates until the
@@ -226,7 +226,7 @@ export function Check() {
 					<Sheet />
 					<div
 						aria-hidden="true"
-						className="check-lens font-martian absolute inset-0 flex flex-col gap-[2.2cqw] overflow-hidden rounded-paper p-[7cqw] text-[2.15cqw] leading-[1.7] text-[oklch(0.9_0.09_150)] opacity-(--lo)"
+						className="check-lens font-martian absolute inset-0 flex flex-col gap-[2.2cqw] overflow-hidden rounded-paper p-[7cqw] text-[2.15cqw] leading-[1.7] text-[oklch(0.9_0.09_30)] opacity-(--lo)"
 					>
 						<ParsedTextLive />
 					</div>
@@ -239,7 +239,7 @@ export function Check() {
 					/>
 					<span
 						aria-hidden="true"
-						className="font-martian pointer-events-none absolute top-[calc(var(--ly,16%)-14.5cqw)] left-(--lx,50%) -translate-x-1/2 -translate-y-full rounded-xs bg-[oklch(0.2_0.03_160)] px-[9px] py-[5px] text-xs leading-none font-medium whitespace-nowrap text-[oklch(0.88_0.09_150)] opacity-(--lo)"
+						className="font-martian pointer-events-none absolute top-[calc(var(--ly,16%)-14.5cqw)] left-(--lx,50%) -translate-x-1/2 -translate-y-full rounded-xs bg-[oklch(0.2_0.03_160)] px-[9px] py-[5px] text-xs leading-none font-medium whitespace-nowrap text-[oklch(0.88_0.09_30)] opacity-(--lo)"
 					>
 						{/* The same name as the ATS checker and the editor's Check, so the doorway leads into the same world. */}
 						{t`What a parser reads`}

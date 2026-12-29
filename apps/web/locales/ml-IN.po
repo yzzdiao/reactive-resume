@@ -1825,7 +1825,7 @@ msgstr "{stage} · ഇതുവരെ അപേക്ഷിച്ചിട്ട
 
 #: src/features/homepage/header.tsx
 msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, one {GitHub-ൽ Reactive Resume-ന് സ്റ്റാർ നൽകുക, # സ്റ്റാർ} other {GitHub-ൽ Reactive Resume-ന് സ്റ്റാർ നൽകുക, # സ്റ്റാറുകൾ}}"
+msgstr "{stars, plural, one {GitHub-ൽ Yang’s Resume-ന് സ്റ്റാർ നൽകുക, # സ്റ്റാർ} other {GitHub-ൽ Yang’s Resume-ന് സ്റ്റാർ നൽകുക, # സ്റ്റാറുകൾ}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2128,7 +2128,7 @@ msgstr "ഫോക്കസ് ചെയ്ത എഡിറ്റ് A സ്വ�
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "ഈ കത്തിൻ്റെ ഒരു ബാക്കപ്പ്. ഒരു അക്ഷരമായി Reactive Resume-ലേക്ക് തിരികെ ഇറക്കുമതി ചെയ്യുന്നു."
+msgstr "ഈ കത്തിൻ്റെ ഒരു ബാക്കപ്പ്. ഒരു അക്ഷരമായി Yang’s Resume-ലേക്ക് തിരികെ ഇറക്കുമതി ചെയ്യുന്നു."
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2144,7 +2144,7 @@ msgstr "ഒരു സുഖപ്രദമായ നീളം, അത് ഒര�
 
 #: src/features/resume/share/download-tab.tsx
 msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "പൂർണ്ണമായ ബാക്കപ്പ്. Reactive Resume-ലേക്ക് തിരികെ ഇംപോർട്ട് ചെയ്യാം."
+msgstr "പൂർണ്ണമായ ബാക്കപ്പ്. Yang’s Resume-ലേക്ക് തിരികെ ഇംപോർട്ട് ചെയ്യാം."
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2457,7 +2457,7 @@ msgstr "ഉറക്കെ പറയുമ്പോൾ ഏകദേശം 90 സ
 
 #: src/features/settings/root.tsx
 msgid "About Reactive Resume"
-msgstr "Reactive Resume-നെക്കുറിച്ച്"
+msgstr "Yang’s Resume-നെക്കുറിച്ച്"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -6365,7 +6365,7 @@ msgstr "ഈ എഡിറ്റുകൾ നിർദ്ദേശിക്കാ�
 
 #: src/libs/error-message.ts
 msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "Reactive Resume-ലേക്ക് എത്താനായില്ല. നിങ്ങളുടെ ഇൻ്റർനെറ്റ് കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
+msgstr "Yang’s Resume-ലേക്ക് എത്താനായില്ല. നിങ്ങളുടെ ഇൻ്റർനെറ്റ് കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8168,7 +8168,7 @@ msgstr "അഭിമുഖം എഡിറ്റ് ചെയ്യുക..."
 
 #: src/features/ats-checker/checker.tsx
 msgid "Edit it in Reactive Resume"
-msgstr "Reactive Resume-ൽ തിരുത്തുക"
+msgstr "Yang’s Resume-ൽ തിരുത്തുക"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8661,7 +8661,7 @@ msgstr "കൃത്യം കുറഞ്ഞ തുക"
 
 #: src/features/homepage/sections.tsx
 msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "റെസ്യൂമെകളെക്കുറിച്ച് അഭിപ്രായങ്ങൾ പങ്കിടുക, ചോദ്യങ്ങൾ ചോദിക്കുക, കമ്മ്യൂണിറ്റിയോടൊപ്പം Reactive Resume രൂപപ്പെടുത്താൻ സഹായിക്കുക."
+msgstr "റെസ്യൂമെകളെക്കുറിച്ച് അഭിപ്രായങ്ങൾ പങ്കിടുക, ചോദ്യങ്ങൾ ചോദിക്കുക, കമ്മ്യൂണിറ്റിയോടൊപ്പം Yang’s Resume രൂപപ്പെടുത്താൻ സഹായിക്കുക."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9270,7 +9270,7 @@ msgstr "Microsoft Word ആവശ്യപ്പെടുന്ന പോർട�
 
 #: src/features/auth/email-text.ts
 msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "സുരക്ഷയ്ക്കായി, Reactive Resume അയച്ച ഇമെയിലുകളിലെ ലിങ്കുകൾ മാത്രം ഉപയോഗിക്കുക."
+msgstr "സുരക്ഷയ്ക്കായി, Yang’s Resume അയച്ച ഇമെയിലുകളിലെ ലിങ്കുകൾ മാത്രം ഉപയോഗിക്കുക."
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9348,11 +9348,11 @@ msgstr "“{0}”-നായി കണ്ടെത്തി · പോസ്റ്
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "കണ്ടെത്തിയ പോസ്റ്റിംഗ് ലിങ്കുകൾ Reactive Resume-ഉം വായിക്കപ്പെടുന്ന സൈറ്റുകളും വായിക്കുന്നു."
+msgstr "കണ്ടെത്തിയ പോസ്റ്റിംഗ് ലിങ്കുകൾ Yang’s Resume-ഉം വായിക്കപ്പെടുന്ന സൈറ്റുകളും വായിക്കുന്നു."
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "കണ്ടെത്തിയ പോസ്റ്റിംഗ് ലിങ്കുകൾ Reactive Resume-ഉം ആവശ്യമെങ്കിൽ {reader}-ഉം വായിക്കപ്പെടുന്ന സൈറ്റുകളും വായിക്കുന്നു. വായനയ്ക്ക് നിരക്ക് ഈടാക്കിയേക്കാം."
+msgstr "കണ്ടെത്തിയ പോസ്റ്റിംഗ് ലിങ്കുകൾ Yang’s Resume-ഉം ആവശ്യമെങ്കിൽ {reader}-ഉം വായിക്കപ്പെടുന്ന സൈറ്റുകളും വായിക്കുന്നു. വായനയ്ക്ക് നിരക്ക് ഈടാക്കിയേക്കാം."
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9632,7 +9632,7 @@ msgstr "ഡാഷ്ബോർഡിലേക്കു പോകുക"
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
 msgid "Go to Reactive Resume"
-msgstr "Reactive Resume-ലേക്ക് പോകുക"
+msgstr "Yang’s Resume-ലേക്ക് പോകുക"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9648,7 +9648,7 @@ msgstr "നിങ്ങൾ പബ്ലിഷ് ചെയ്യുമ്പോ�
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
 msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "അവിടെ ഭാഗ്യം. ആളുകൾ ചിപ്പ് ഇൻ ചെയ്യുന്നതിനാൽ Reactive Resume സൗജന്യമായി തുടരുന്നു."
+msgstr "അവിടെ ഭാഗ്യം. ആളുകൾ ചിപ്പ് ഇൻ ചെയ്യുന്നതിനാൽ Yang’s Resume സൗജന്യമായി തുടരുന്നു."
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10495,7 +10495,7 @@ msgstr "ഓഫറിൽ ഇക്വിറ്റി ഉൾപ്പെടുന�
 
 #: src/features/homepage/faq.tsx
 msgid "Is Reactive Resume really free?"
-msgstr "Reactive Resume ശരിക്കും സൗജന്യമാണോ?"
+msgstr "Yang’s Resume ശരിക്കും സൗജന്യമാണോ?"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11476,11 +11476,11 @@ msgstr "ഈ കഥ പരിശീലിക്കാൻ ഒരു വസ്ത�
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume (recommended)"
-msgstr "ഒരു Reactive Resume ബന്ധിപ്പിക്കുക (ശുപാർശ ചെയ്യുന്നു)"
+msgstr "ഒരു Yang’s Resume ബന്ധിപ്പിക്കുക (ശുപാർശ ചെയ്യുന്നു)"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "ഓരോ ആവശ്യകതയ്ക്കും എതിരെയുള്ള ഫിറ്റ് പരിശോധനയ്ക്കും ടെയ്ലറിംഗിനുമായി ഒരു Reactive Resume ബന്ധിക്കുക."
+msgstr "ഓരോ ആവശ്യകതയ്ക്കും എതിരെയുള്ള ഫിറ്റ് പരിശോധനയ്ക്കും ടെയ്ലറിംഗിനുമായി ഒരു Yang’s Resume ബന്ധിക്കുക."
 
 #: src/features/resume/editor/write/custom-fields.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11877,11 +11877,11 @@ msgstr "{1}-ൽ {0} എണ്ണം പൊതുവാക്കി. ലെറ്
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume"
-msgstr "Reactive Resume ഉപയോഗിച്ച് നിർമ്മിച്ചത്"
+msgstr "Yang’s Resume ഉപയോഗിച്ച് നിർമ്മിച്ചത്"
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume, free and open source"
-msgstr "Reactive Resume ഉപയോഗിച്ച് നിർമ്മിച്ചത്, സ്വതന്ത്രവും ഓപ്പൺ സോഴ്‌സും"
+msgstr "Yang’s Resume ഉപയോഗിച്ച് നിർമ്മിച്ചത്, സ്വതന്ത്രവും ഓപ്പൺ സോഴ്‌സും"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -14829,7 +14829,7 @@ msgstr "PDF, JSON, LinkedIn ഫയലുകൾ ഇതില്ലാതെ ഈ �
 
 #: src/features/homepage/faq.tsx
 msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word (DOCX), Markdown, JSON. JSON കയറ്റുമതി നിങ്ങൾ സ്വയം ഹോസ്റ്റ് ചെയ്യുന്നതുൾപ്പെടെ ഏത് Reactive Resume-ലേയ്ക്കും തിരികെ ഇറക്കുമതി ചെയ്യുന്നു, അതിനാൽ നിങ്ങളുടെ ഡാറ്റ ഒരിക്കലും ലോക്ക് ചെയ്യപ്പെടില്ല."
+msgstr "PDF, Word (DOCX), Markdown, JSON. JSON കയറ്റുമതി നിങ്ങൾ സ്വയം ഹോസ്റ്റ് ചെയ്യുന്നതുൾപ്പെടെ ഏത് Yang’s Resume-ലേയ്ക്കും തിരികെ ഇറക്കുമതി ചെയ്യുന്നു, അതിനാൽ നിങ്ങളുടെ ഡാറ്റ ഒരിക്കലും ലോക്ക് ചെയ്യപ്പെടില്ല."
 
 #: src/features/documents/drop-to-import.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15770,15 +15770,15 @@ msgstr "Re: സീനിയർ പ്രോഡക്റ്റ് ഡിസൈന
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
 msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgstr "Yang’s Resume {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
 msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume MIT ലൈസൻസിന് കീഴിലുള്ള ഓപ്പൺ സോഴ്‌സാണ്. Amruth Pillai-യും ഒരു കൂട്ടം സംഭാവകരുമാണ് ഇത് നടത്തിക്കൊണ്ടുപോകുന്നത്, ഹോസ്റ്റിംഗിനും വികസനത്തിനുമുള്ള ചെലവ് സംഭാവനകളിലൂടെയാണ്. പണമടച്ചുള്ള പ്ലാൻ ഇല്ല."
+msgstr "Yang’s Resume MIT ലൈസൻസിന് കീഴിലുള്ള ഓപ്പൺ സോഴ്‌സാണ്. Amruth Pillai-യും ഒരു കൂട്ടം സംഭാവകരുമാണ് ഇത് നടത്തിക്കൊണ്ടുപോകുന്നത്, ഹോസ്റ്റിംഗിനും വികസനത്തിനുമുള്ള ചെലവ് സംഭാവനകളിലൂടെയാണ്. പണമടച്ചുള്ള പ്ലാൻ ഇല്ല."
 
 #: src/features/settings/preferences.tsx
 msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume വിവർത്തനം ചെയ്യുന്നത് സന്നദ്ധപ്രവർത്തകരാണ്."
+msgstr "Yang’s Resume വിവർത്തനം ചെയ്യുന്നത് സന്നദ്ധപ്രവർത്തകരാണ്."
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -18579,7 +18579,7 @@ msgstr "കാണിക്കുക"
 
 #: src/features/resume/share/share-panel.tsx
 msgid "Show “Made with Reactive Resume”"
-msgstr "“Reactive Resume ഉപയോഗിച്ച് നിർമ്മിച്ചത്” കാണിക്കുക"
+msgstr "“Yang’s Resume ഉപയോഗിച്ച് നിർമ്മിച്ചത്” കാണിക്കുക"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -19267,7 +19267,7 @@ msgstr "സ്റ്റാൻഡേർഡ് വിഭാഗം തലക്ക�
 
 #: src/features/homepage/header.tsx
 msgid "Star Reactive Resume on GitHub"
-msgstr "GitHub-ൽ Reactive Resume നക്ഷത്രമിടുക"
+msgstr "GitHub-ൽ Yang’s Resume നക്ഷത്രമിടുക"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20933,7 +20933,7 @@ msgstr "ഈ ഫയൽ വായിക്കാനാവുന്ന ഒരു �
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "ഈ ഫയൽ തരം ഇറക്കുമതി ചെയ്യാൻ കഴിയില്ല. ഒരു PDF, Word, Reactive Resume അല്ലെങ്കിൽ JSON Resume ഫയൽ അല്ലെങ്കിൽ LinkedIn കയറ്റുമതി (.zip) ഉപയോഗിക്കുക."
+msgstr "ഈ ഫയൽ തരം ഇറക്കുമതി ചെയ്യാൻ കഴിയില്ല. ഒരു PDF, Word, Yang’s Resume അല്ലെങ്കിൽ JSON Resume ഫയൽ അല്ലെങ്കിൽ LinkedIn കയറ്റുമതി (.zip) ഉപയോഗിക്കുക."
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20965,7 +20965,7 @@ msgstr "ഇത് സാധാരണ റിസ്യൂം പേജ് വല�
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "ഈ JSON ഒരു Reactive Resume അല്ലെങ്കിൽ JSON Resume ഫയൽ അല്ല."
+msgstr "ഈ JSON ഒരു Yang’s Resume അല്ലെങ്കിൽ JSON Resume ഫയൽ അല്ല."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21469,7 +21469,7 @@ msgstr "നിങ്ങൾ അപേക്ഷിക്കുന്ന ജോല�
 
 #: src/features/applications/components/insights-view.tsx
 msgid "Tracked using Reactive Resume"
-msgstr "Reactive Resume ഉപയോഗിച്ച് ട്രാക്ക് ചെയ്തത്"
+msgstr "Yang’s Resume ഉപയോഗിച്ച് ട്രാക്ക് ചെയ്തത്"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21737,7 +21737,7 @@ msgstr "രണ്ട് ഓഫറുകൾ, ഓരോന്നും സ്വ�
 
 #: src/features/auth/layout.tsx
 msgid "Two resumes made with Reactive Resume"
-msgstr "Reactive Resume ഉപയോഗിച്ച് നിർമ്മിച്ച രണ്ട് റെസ്യൂമെകൾ"
+msgstr "Yang’s Resume ഉപയോഗിച്ച് നിർമ്മിച്ച രണ്ട് റെസ്യൂമെകൾ"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -23493,11 +23493,11 @@ msgstr "അതെ. നിങ്ങൾ ട്രാക്ക് ചെയ്യ�
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "അതെ. ഒരു PDF, ഒരു LinkedIn ഡാറ്റ എക്‌സ്‌പോർട്ട്, ഒരു JSON Resume ഫയൽ അല്ലെങ്കിൽ ഒരു Reactive Resume എക്‌സ്‌പോർട്ട് എന്നിവ ഇറക്കുമതി ചെയ്യുക, തുടർന്ന് അത് നിർത്തിയിടത്ത് നിന്ന് എടുക്കുക. ഒരു AI ദാതാവ് സജ്ജീകരിക്കുമ്പോൾ, Word ഡോക്യുമെൻ്റുകളും പ്രവർത്തിക്കുന്നു."
+msgstr "അതെ. ഒരു PDF, ഒരു LinkedIn ഡാറ്റ എക്‌സ്‌പോർട്ട്, ഒരു JSON Resume ഫയൽ അല്ലെങ്കിൽ ഒരു Yang’s Resume എക്‌സ്‌പോർട്ട് എന്നിവ ഇറക്കുമതി ചെയ്യുക, തുടർന്ന് അത് നിർത്തിയിടത്ത് നിന്ന് എടുക്കുക. ഒരു AI ദാതാവ് സജ്ജീകരിക്കുമ്പോൾ, Word ഡോക്യുമെൻ്റുകളും പ്രവർത്തിക്കുന്നു."
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "അതെ. Reactive Resume MIT License എന്നതിന് കീഴിലുള്ള ഓപ്പൺ സോഴ്‌സാണ് കൂടാതെ Docker ഇമേജായി ഷിപ്പുചെയ്യുന്നു, അതിനാൽ ഇത് നിങ്ങളുടെ സ്വന്തം ഡാറ്റാബേസും സംഭരണവും ഉപയോഗിച്ച് നിങ്ങളുടെ സ്വന്തം സെർവറിൽ പ്രവർത്തിക്കുന്നു."
+msgstr "അതെ. Yang’s Resume MIT License എന്നതിന് കീഴിലുള്ള ഓപ്പൺ സോഴ്‌സാണ് കൂടാതെ Docker ഇമേജായി ഷിപ്പുചെയ്യുന്നു, അതിനാൽ ഇത് നിങ്ങളുടെ സ്വന്തം ഡാറ്റാബേസും സംഭരണവും ഉപയോഗിച്ച് നിങ്ങളുടെ സ്വന്തം സെർവറിൽ പ്രവർത്തിക്കുന്നു."
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"

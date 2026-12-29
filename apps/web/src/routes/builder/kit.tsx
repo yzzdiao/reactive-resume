@@ -32,6 +32,7 @@ import { Switch } from "@reactive-resume/ui/components/switch";
 import { Tabs, TabsCount, TabsList, TabsTrigger } from "@reactive-resume/ui/components/tabs";
 import { toast } from "@reactive-resume/ui/components/toast";
 import { cn } from "@reactive-resume/utils/style";
+import { BRAND } from "@/components/brand";
 import { CategoryStrip } from "@/components/calm/category-strip";
 import { Crumb, CrumbLink } from "@/components/calm/crumb";
 import {
@@ -655,7 +656,7 @@ function KitPage() {
 								>
 									<div className="mb-2 flex h-9 items-center gap-2.5 px-2 text-[15px]/5 font-semibold">
 										<BrandIcon variant="icon" alt="" className="size-6 shrink-0" />
-										Reactive Resume
+										<span className="font-brand">{BRAND.cn}</span>
 									</div>
 									<div
 										data-design="srch"

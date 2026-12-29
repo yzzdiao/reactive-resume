@@ -1825,7 +1825,7 @@ msgstr "{stage} · vēl nav pieteikts"
 
 #: src/features/homepage/header.tsx
 msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, zero {Novērtējiet Reactive Resume GitHub ar zvaigzni, # zvaigznes} one {Novērtējiet Reactive Resume GitHub ar zvaigzni, # zvaigzne} other {Novērtējiet Reactive Resume GitHub ar zvaigzni, # zvaigznes}}"
+msgstr "{stars, plural, zero {Novērtējiet Yang’s Resume GitHub ar zvaigzni, # zvaigznes} one {Novērtējiet Yang’s Resume GitHub ar zvaigzni, # zvaigzne} other {Novērtējiet Yang’s Resume GitHub ar zvaigzni, # zvaigznes}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2128,7 +2128,7 @@ msgstr "A pieņem un R noraida fokusēto labojumu. ↑ un ↓ pāriet starp labo
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "Šīs vēstules dublējums. Importē atpakaļ Reactive Resume kā vēstuli."
+msgstr "Šīs vēstules dublējums. Importē atpakaļ Yang’s Resume kā vēstuli."
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2144,7 +2144,7 @@ msgstr "Ērts garums, un tas ietilpst vienā lapā."
 
 #: src/features/resume/share/download-tab.tsx
 msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "Pilna rezerves kopija. Importējama atpakaļ Reactive Resume."
+msgstr "Pilna rezerves kopija. Importējama atpakaļ Yang’s Resume."
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2457,7 +2457,7 @@ msgstr "Apmēram 90 sekundes, runājot skaļi"
 
 #: src/features/settings/root.tsx
 msgid "About Reactive Resume"
-msgstr "Par Reactive Resume"
+msgstr "Par Yang’s Resume"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -6365,7 +6365,7 @@ msgstr "Nevarēja piedāvāt šos labojumus: {0}"
 
 #: src/libs/error-message.ts
 msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "Nevarēja sazināties ar Reactive Resume. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz."
+msgstr "Nevarēja sazināties ar Yang’s Resume. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8168,7 +8168,7 @@ msgstr "Rediģēt interviju…"
 
 #: src/features/ats-checker/checker.tsx
 msgid "Edit it in Reactive Resume"
-msgstr "Labojiet to Reactive Resume"
+msgstr "Labojiet to Yang’s Resume"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8661,7 +8661,7 @@ msgstr "Tieši minimums"
 
 #: src/features/homepage/sections.tsx
 msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "Apmainieties ar atsauksmēm par CV, uzdodiet jautājumus un palīdziet kopā ar kopienu veidot Reactive Resume."
+msgstr "Apmainieties ar atsauksmēm par CV, uzdodiet jautājumus un palīdziet kopā ar kopienu veidot Yang’s Resume."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9270,7 +9270,7 @@ msgstr "Portāliem un personāla atlases speciālistiem, kas prasa Word. Vienkā
 
 #: src/features/auth/email-text.ts
 msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "Drošības labad izmantojiet tikai saites no e-pastiem, ko sūta Reactive Resume."
+msgstr "Drošības labad izmantojiet tikai saites no e-pastiem, ko sūta Yang’s Resume."
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9348,11 +9348,11 @@ msgstr "Atrasts vaicājumam “{0}” · sludinājums pārbaudīts {1}"
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Atrastās sludinājumu saites izlasa Reactive Resume un vietnes, kuras tiek lasītas."
+msgstr "Atrastās sludinājumu saites izlasa Yang’s Resume un vietnes, kuras tiek lasītas."
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Atrastās sludinājumu saites izlasa Reactive Resume un, ja nepieciešams, {reader}, kā arī vietnes, kuras tiek lasītas. Lasītājs var iekasēt maksu."
+msgstr "Atrastās sludinājumu saites izlasa Yang’s Resume un, ja nepieciešams, {reader}, kā arī vietnes, kuras tiek lasītas. Lasītājs var iekasēt maksu."
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9632,7 +9632,7 @@ msgstr "Doties uz vadības paneli"
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
 msgid "Go to Reactive Resume"
-msgstr "Doties uz Reactive Resume"
+msgstr "Doties uz Yang’s Resume"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9648,7 +9648,7 @@ msgstr "Kļūst pieejams adresē {0}, kad publicējat."
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
 msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "Lai veicas ārā. Reactive Resume paliek bez maksas, jo cilvēki iesaistās."
+msgstr "Lai veicas ārā. Yang’s Resume paliek bez maksas, jo cilvēki iesaistās."
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10495,7 +10495,7 @@ msgstr "Vai piedāvājumā ir iekļautas akcijas?"
 
 #: src/features/homepage/faq.tsx
 msgid "Is Reactive Resume really free?"
-msgstr "Vai Reactive Resume tiešām ir bezmaksas?"
+msgstr "Vai Yang’s Resume tiešām ir bezmaksas?"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11476,7 +11476,7 @@ msgstr "Piesaistiet faktu, lai trenētu šo stāstu"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume (recommended)"
-msgstr "Saistīt Reactive Resume (ieteicams)"
+msgstr "Saistīt Yang’s Resume (ieteicams)"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
@@ -11877,11 +11877,11 @@ msgstr "Publiski padarīti {0} no {1}. Vēstulēm nav publiskas saites, un bloķ
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume"
-msgstr "Izveidots ar Reactive Resume"
+msgstr "Izveidots ar Yang’s Resume"
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume, free and open source"
-msgstr "Izgatavots ar Reactive Resume, bezmaksas un atvērtā koda"
+msgstr "Izgatavots ar Yang’s Resume, bezmaksas un atvērtā koda"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -14829,7 +14829,7 @@ msgstr "PDF, JSON un LinkedIn faili tiek importēti šajā ierīcē bez tā."
 
 #: src/features/homepage/faq.tsx
 msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word (DOCX), Markdown un JSON. JSON eksports tiek importēts atpakaļ jebkurā Reactive Resume, tostarp tajā, kuru mitināt pats, tāpēc jūsu dati nekad netiek bloķēti."
+msgstr "PDF, Word (DOCX), Markdown un JSON. JSON eksports tiek importēts atpakaļ jebkurā Yang’s Resume, tostarp tajā, kuru mitināt pats, tāpēc jūsu dati nekad netiek bloķēti."
 
 #: src/features/documents/drop-to-import.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15770,15 +15770,15 @@ msgstr "Re: Vecākais produktu dizainers"
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
 msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgstr "Yang’s Resume {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
 msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume ir atvērtā koda programma ar MIT licenci. To uztur Amruth Pillai un līdzautoru kopiena, bet ziedojumi sedz mitināšanas un izstrādes izmaksas. Maksas plāna nav."
+msgstr "Yang’s Resume ir atvērtā koda programma ar MIT licenci. To uztur Amruth Pillai un līdzautoru kopiena, bet ziedojumi sedz mitināšanas un izstrādes izmaksas. Maksas plāna nav."
 
 #: src/features/settings/preferences.tsx
 msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume tulko brīvprātīgie."
+msgstr "Yang’s Resume tulko brīvprātīgie."
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -18579,7 +18579,7 @@ msgstr "Rādīt"
 
 #: src/features/resume/share/share-panel.tsx
 msgid "Show “Made with Reactive Resume”"
-msgstr "Rādīt “Izveidots ar Reactive Resume”"
+msgstr "Rādīt “Izveidots ar Yang’s Resume”"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -19267,7 +19267,7 @@ msgstr "Standarta sadaļu virsraksti"
 
 #: src/features/homepage/header.tsx
 msgid "Star Reactive Resume on GitHub"
-msgstr "Zvaigzne Reactive Resume uz GitHub"
+msgstr "Zvaigzne Yang’s Resume uz GitHub"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20933,7 +20933,7 @@ msgstr "Šis fails nav salasāms attēls. Izvēlieties PNG, JPEG, WebP vai GIF f
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "Šo faila veidu nevar importēt. Izmantojiet PDF, Word, Reactive Resume vai JSON Resume failu vai LinkedIn eksporta failu (.zip)."
+msgstr "Šo faila veidu nevar importēt. Izmantojiet PDF, Word, Yang’s Resume vai JSON Resume failu vai LinkedIn eksporta failu (.zip)."
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20965,7 +20965,7 @@ msgstr "Šis nav ierasts CV lapas izmērs."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "Šis JSON nav Reactive Resume vai JSON Resume fails."
+msgstr "Šis JSON nav Yang’s Resume vai JSON Resume fails."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21469,7 +21469,7 @@ msgstr "Sekojiet darbam, uz kuru piesakāties, un piesaistiet nosūtīto CV."
 
 #: src/features/applications/components/insights-view.tsx
 msgid "Tracked using Reactive Resume"
-msgstr "Izsekots ar Reactive Resume"
+msgstr "Izsekots ar Yang’s Resume"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21737,7 +21737,7 @@ msgstr "Divi piedāvājumi, katrs savā valūtā un algas periodā."
 
 #: src/features/auth/layout.tsx
 msgid "Two resumes made with Reactive Resume"
-msgstr "Divi CV, kas izveidoti ar Reactive Resume"
+msgstr "Divi CV, kas izveidoti ar Yang’s Resume"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -23493,11 +23493,11 @@ msgstr "Jā. Katram izsekotajam darbam ir sava darba telpa: pārbaudiet atbilst�
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "Jā. Importējiet PDF, LinkedIn datu eksportu, JSON Resume failu vai Reactive Resume eksportēšanu, pēc tam turpiniet no vietas, kur tas tika pārtraukts. Ja ir iestatīts AI nodrošinātājs, darbojas arī Word dokumenti."
+msgstr "Jā. Importējiet PDF, LinkedIn datu eksportu, JSON Resume failu vai Yang’s Resume eksportēšanu, pēc tam turpiniet no vietas, kur tas tika pārtraukts. Ja ir iestatīts AI nodrošinātājs, darbojas arī Word dokumenti."
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "Jā. Reactive Resume ir atvērtā koda MIT License un tiek piegādāts kā Docker attēls, tāpēc tas darbojas jūsu serverī ar jūsu datu bāzi un krātuvi."
+msgstr "Jā. Yang’s Resume ir atvērtā koda MIT License un tiek piegādāts kā Docker attēls, tāpēc tas darbojas jūsu serverī ar jūsu datu bāzi un krātuvi."
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"

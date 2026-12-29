@@ -1,6 +1,13 @@
 @import "@reactive-resume/ui/globals.css";
 @import "./features/homepage/landing.css";
 
+/* 杨记简历字标：中文衬线（思源宋体 / 宋体） */
+@utility font-brand {
+	font-family: "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+}
+
 /* Check's score ring: the arc eases to a new score, so a fix visibly counts. */
 @property --ring-value {
 	syntax: "<percentage>";

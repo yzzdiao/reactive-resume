@@ -109,9 +109,9 @@ export async function handleResumesSitemap(page: number) {
 export function handleLlms() {
 	const baseUrl = appUrl();
 	const body = [
-		"# Reactive Resume",
+		"# Yang’s Resume",
 		"",
-		`> Reactive Resume is a free and open-source resume builder. Write a resume in an editor beside a live page, pick one of ${templateSchema.options.length} templates, check that applicant tracking systems can read it, tailor it to a job posting, and share it at a public link or download it. No ads, no tracking, no paid tier; it is funded by donations and released under the MIT License.`,
+		`> Yang’s Resume is a free and open-source resume builder. Write a resume in an editor beside a live page, pick one of ${templateSchema.options.length} templates, check that applicant tracking systems can read it, tailor it to a job posting, and share it at a public link or download it. No ads, no tracking, no paid tier; it is funded by donations and released under the MIT License.`,
 		"",
 		"## Search",
 		"",
@@ -119,7 +119,7 @@ export function handleLlms() {
 		"",
 		"## Product",
 		"",
-		`- [Homepage](${baseUrl}/): what Reactive Resume does, with answers to common questions.`,
+		`- [Homepage](${baseUrl}/): what Yang’s Resume does, with answers to common questions.`,
 		`- [Resume templates](${baseUrl}/resume-templates): browse all ${templateSchema.options.length} free templates, compare layouts and download sample PDFs.`,
 		`- [ATS checker](${baseUrl}/ats-checker): a free tool that shows the text applicant tracking systems extract from a resume PDF and what to fix. It runs in the browser; the file is never uploaded.`,
 		`- [Get started](${baseUrl}/dashboard): create an account and a first resume.`,
@@ -128,7 +128,7 @@ export function handleLlms() {
 		"",
 		"- Price: free, every feature. Optional donations through GitHub Sponsors and Open Collective.",
 		"- Export: PDF, Word (DOCX), Markdown and JSON.",
-		"- Import: PDF, LinkedIn data export, JSON Resume, Reactive Resume JSON; Word files with an AI provider.",
+		"- Import: PDF, LinkedIn data export, JSON Resume, Yang’s Resume JSON; Word files with an AI provider.",
 		"- Sharing: private by default; a public link or a password-protected link, changeable at any time.",
 		"- AI: optional, with the user's own API key (OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama and others). Nothing is sent to an AI service without one.",
 		"- Also includes: cover letters, a job application tracker, version history, passkeys and two-factor authentication.",
@@ -137,7 +137,7 @@ export function handleLlms() {
 		"",
 		"## Documentation",
 		"",
-		`- [Documentation](${DOCS_URL}): guides for using and self-hosting Reactive Resume.`,
+		`- [Documentation](${DOCS_URL}): guides for using and self-hosting Yang’s Resume.`,
 		`- [Documentation llms.txt](${DOCS_URL}/llms.txt)`,
 		`- [Self-hosting with Docker](${DOCS_URL}/self-hosting/docker)`,
 		`- [API reference](${DOCS_URL}/api-reference)`,

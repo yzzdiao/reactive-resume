@@ -1825,7 +1825,7 @@ msgstr "{stage} · chưa ứng tuyển"
 
 #: src/features/homepage/header.tsx
 msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, other {Gắn sao cho Reactive Resume trên GitHub, # sao}}"
+msgstr "{stars, plural, other {Gắn sao cho Yang’s Resume trên GitHub, # sao}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2128,7 +2128,7 @@ msgstr "A chấp nhận và R từ chối chỉnh sửa tập trung. ↑ và ↓
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "Bản sao lưu của bức thư này. Nhập lại vào Reactive Resume dưới dạng một lá thư."
+msgstr "Bản sao lưu của bức thư này. Nhập lại vào Yang’s Resume dưới dạng một lá thư."
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2144,7 +2144,7 @@ msgstr "Độ dài vừa phải và vừa vặn trên một trang."
 
 #: src/features/resume/share/download-tab.tsx
 msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "Bản sao lưu đầy đủ. Có thể nhập lại vào Reactive Resume."
+msgstr "Bản sao lưu đầy đủ. Có thể nhập lại vào Yang’s Resume."
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2457,7 +2457,7 @@ msgstr "Khoảng 90 giây khi nói"
 
 #: src/features/settings/root.tsx
 msgid "About Reactive Resume"
-msgstr "Giới thiệu về Reactive Resume"
+msgstr "Giới thiệu về Yang’s Resume"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -6365,7 +6365,7 @@ msgstr "Không thể đề xuất những chỉnh sửa này: {0}"
 
 #: src/libs/error-message.ts
 msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "Không thể kết nối với Reactive Resume. Hãy kiểm tra kết nối internet rồi thử lại."
+msgstr "Không thể kết nối với Yang’s Resume. Hãy kiểm tra kết nối internet rồi thử lại."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8168,7 +8168,7 @@ msgstr "Chỉnh sửa cuộc phỏng vấn…"
 
 #: src/features/ats-checker/checker.tsx
 msgid "Edit it in Reactive Resume"
-msgstr "Chỉnh sửa trong Reactive Resume"
+msgstr "Chỉnh sửa trong Yang’s Resume"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8661,7 +8661,7 @@ msgstr "Đúng bằng mức tối thiểu"
 
 #: src/features/homepage/sections.tsx
 msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "Trao đổi góp ý về CV, đặt câu hỏi và cùng cộng đồng định hình Reactive Resume."
+msgstr "Trao đổi góp ý về CV, đặt câu hỏi và cùng cộng đồng định hình Yang’s Resume."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9270,7 +9270,7 @@ msgstr "Cho các cổng tuyển dụng và nhà tuyển dụng yêu cầu Word. 
 
 #: src/features/auth/email-text.ts
 msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "Vì lý do bảo mật, chỉ dùng các liên kết từ email do Reactive Resume gửi."
+msgstr "Vì lý do bảo mật, chỉ dùng các liên kết từ email do Yang’s Resume gửi."
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9348,11 +9348,11 @@ msgstr "Tìm thấy cho “{0}” · đã kiểm tra tin tuyển dụng {1}"
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Các liên kết tin tuyển dụng tìm được sẽ được Reactive Resume và các trang web đang được đọc xử lý."
+msgstr "Các liên kết tin tuyển dụng tìm được sẽ được Yang’s Resume và các trang web đang được đọc xử lý."
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Các liên kết tin tuyển dụng tìm được sẽ được Reactive Resume và, khi cần, {reader} cùng các trang web đang được đọc xử lý. Trình đọc có thể tính phí."
+msgstr "Các liên kết tin tuyển dụng tìm được sẽ được Yang’s Resume và, khi cần, {reader} cùng các trang web đang được đọc xử lý. Trình đọc có thể tính phí."
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9632,7 +9632,7 @@ msgstr "Đi đến bảng điều khiển"
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
 msgid "Go to Reactive Resume"
-msgstr "Đến Reactive Resume"
+msgstr "Đến Yang’s Resume"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9648,7 +9648,7 @@ msgstr "Sẽ hoạt động tại {0} khi bạn xuất bản."
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
 msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "Chúc may mắn ở ngoài đó. Reactive Resume vẫn miễn phí vì mọi người tham gia."
+msgstr "Chúc may mắn ở ngoài đó. Yang’s Resume vẫn miễn phí vì mọi người tham gia."
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10495,7 +10495,7 @@ msgstr "Cổ phần có nằm trong lời đề nghị không?"
 
 #: src/features/homepage/faq.tsx
 msgid "Is Reactive Resume really free?"
-msgstr "Reactive Resume có thực sự miễn phí không?"
+msgstr "Yang’s Resume có thực sự miễn phí không?"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11476,11 +11476,11 @@ msgstr "Liên kết một dữ kiện để luyện tập câu chuyện này"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume (recommended)"
-msgstr "Liên kết Reactive Resume (được khuyến nghị)"
+msgstr "Liên kết Yang’s Resume (được khuyến nghị)"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "Liên kết một sơ yếu lý lịch Reactive Resume để kiểm tra mức độ phù hợp với từng yêu cầu và điều chỉnh."
+msgstr "Liên kết một sơ yếu lý lịch Yang’s Resume để kiểm tra mức độ phù hợp với từng yêu cầu và điều chỉnh."
 
 #: src/features/resume/editor/write/custom-fields.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11877,11 +11877,11 @@ msgstr "Đã đặt {0}/{1} thành công khai. Thư không có liên kết công
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume"
-msgstr "Được tạo bằng Reactive Resume"
+msgstr "Được tạo bằng Yang’s Resume"
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume, free and open source"
-msgstr "Được tạo bằng Reactive Resume, mã nguồn mở và miễn phí"
+msgstr "Được tạo bằng Yang’s Resume, mã nguồn mở và miễn phí"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -14829,7 +14829,7 @@ msgstr "Tệp PDF, JSON và LinkedIn được nhập trên thiết bị này mà
 
 #: src/features/homepage/faq.tsx
 msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word (DOCX), Markdown Và JSON. các JSON xuất khẩu nhập khẩu trở lại bất kỳ Reactive Resume, bao gồm cả máy chủ do bạn tự lưu trữ nên dữ liệu của bạn không bao giờ bị khóa."
+msgstr "PDF, Word (DOCX), Markdown Và JSON. các JSON xuất khẩu nhập khẩu trở lại bất kỳ Yang’s Resume, bao gồm cả máy chủ do bạn tự lưu trữ nên dữ liệu của bạn không bao giờ bị khóa."
 
 #: src/features/documents/drop-to-import.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15770,15 +15770,15 @@ msgstr "Re: Nhà thiết kế sản phẩm cao cấp"
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
 msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgstr "Yang’s Resume {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
 msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume là mã nguồn mở theo Giấy phép MIT. Amruth Pillai và cộng đồng người đóng góp duy trì dự án, còn tiền quyên góp chi trả cho lưu trữ và phát triển. Không có gói trả phí."
+msgstr "Yang’s Resume là mã nguồn mở theo Giấy phép MIT. Amruth Pillai và cộng đồng người đóng góp duy trì dự án, còn tiền quyên góp chi trả cho lưu trữ và phát triển. Không có gói trả phí."
 
 #: src/features/settings/preferences.tsx
 msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume được dịch bởi tình nguyện viên."
+msgstr "Yang’s Resume được dịch bởi tình nguyện viên."
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -18579,7 +18579,7 @@ msgstr "Hiện"
 
 #: src/features/resume/share/share-panel.tsx
 msgid "Show “Made with Reactive Resume”"
-msgstr "Hiện “Được tạo bằng Reactive Resume”"
+msgstr "Hiện “Được tạo bằng Yang’s Resume”"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -19267,7 +19267,7 @@ msgstr "Tiêu đề phần tiêu chuẩn"
 
 #: src/features/homepage/header.tsx
 msgid "Star Reactive Resume on GitHub"
-msgstr "Sao Reactive Resume trên GitHub"
+msgstr "Sao Yang’s Resume trên GitHub"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20933,7 +20933,7 @@ msgstr "Tệp này không phải là hình ảnh đọc được. Hãy chọn �
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "Không thể nhập loại tệp này. Sử dụng tệp PDF, Word, Reactive Resume hoặc JSON Resume hoặc xuất LinkedIn (.zip)."
+msgstr "Không thể nhập loại tệp này. Sử dụng tệp PDF, Word, Yang’s Resume hoặc JSON Resume hoặc xuất LinkedIn (.zip)."
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20965,7 +20965,7 @@ msgstr "Đây không phải là kích thước trang phổ biến cho sơ yếu 
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "Tệp JSON này không phải là tệp Reactive Resume hoặc JSON Resume."
+msgstr "Tệp JSON này không phải là tệp Yang’s Resume hoặc JSON Resume."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21469,7 +21469,7 @@ msgstr "Theo dõi công việc bạn đang ứng tuyển và liên kết sơ y�
 
 #: src/features/applications/components/insights-view.tsx
 msgid "Tracked using Reactive Resume"
-msgstr "Theo dõi bằng Reactive Resume"
+msgstr "Theo dõi bằng Yang’s Resume"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21737,7 +21737,7 @@ msgstr "Hai lời đề nghị, mỗi lời đề nghị có đơn vị tiền t
 
 #: src/features/auth/layout.tsx
 msgid "Two resumes made with Reactive Resume"
-msgstr "Hai sơ yếu lý lịch được tạo bằng Reactive Resume"
+msgstr "Hai sơ yếu lý lịch được tạo bằng Yang’s Resume"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -23493,11 +23493,11 @@ msgstr "Có. Mỗi công việc bạn theo dõi đều có không gian làm vi�
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "Đúng. Nhập PDF, xuất dữ liệu LinkedIn, tệp JSON Resume hoặc xuất Reactive Resume, sau đó tiếp tục từ nơi nó đã dừng lại. Khi nhà cung cấp AI được thiết lập, tài liệu Word cũng hoạt động."
+msgstr "Đúng. Nhập PDF, xuất dữ liệu LinkedIn, tệp JSON Resume hoặc xuất Yang’s Resume, sau đó tiếp tục từ nơi nó đã dừng lại. Khi nhà cung cấp AI được thiết lập, tài liệu Word cũng hoạt động."
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "Đúng. Reactive Resume là nguồn mở theo MIT License và được gửi dưới dạng hình ảnh Docker, vì vậy nó chạy trên máy chủ của riêng bạn với cơ sở dữ liệu và bộ lưu trữ của riêng bạn."
+msgstr "Đúng. Yang’s Resume là nguồn mở theo MIT License và được gửi dưới dạng hình ảnh Docker, vì vậy nó chạy trên máy chủ của riêng bạn với cơ sở dữ liệu và bộ lưu trữ của riêng bạn."
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"

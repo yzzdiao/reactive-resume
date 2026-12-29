@@ -1,17 +1,15 @@
 import type { CSSProperties, ReactNode } from "react";
 import { i18n } from "@lingui/core";
 import { t } from "@lingui/core/macro";
-import { Trans } from "@lingui/react/macro";
 import { Link } from "@tanstack/react-router";
 import { cn } from "@reactive-resume/utils/style";
-import { getHeadline } from "./hero";
 import { SCENE } from "./scroll";
 import { LanguageDoorway, type LanguagePickerProps } from "./sections";
 import { labelClass } from "./ui";
+import { BRAND, BrandSeal } from "@/components/brand";
 import { useTheme } from "@/features/theme/provider";
 
-const githubUrl = "https://github.com/reactive-resume/reactive-resume";
-const licenseUrl = `${githubUrl}/blob/main/LICENSE`;
+const licenseUrl = `${BRAND.upstreamUrl}/blob/main/LICENSE`;
 // On touch, each link is a 44px row; the column gap closes so the columns don't grow.
 const linkClass =
 	"text-ink transition-colors hover:text-accent-text pointer-coarse:inline-flex pointer-coarse:min-h-11 pointer-coarse:items-center";
@@ -20,48 +18,47 @@ type FooterLink =
 	| { label: string; href: string }
 	| { label: string; to: "/ats-checker" | "/auth/login" | "/auth/register" | "/resume-templates" };
 
+/** 杨记简历自己的页脚导航：产品、杨的作品矩阵、关于、开源致谢（MIT 署名保留给上游）。 */
 const getColumns = (story: boolean): { id: string; title: string; links: FooterLink[] }[] => [
 	{
 		id: "product",
-		title: t`Product`,
+		title: "产品",
 		links: [
-			{ label: t`Templates`, to: "/resume-templates" },
-			{ label: t`Features`, href: story ? "#write" : "https://rxresu.me/#write" },
-			{ label: t`ATS checker`, to: "/ats-checker" },
-			{ label: t`Get started`, to: "/auth/register" },
-			{ label: t`Sign in`, to: "/auth/login" },
+			{ label: "简历模板", to: "/resume-templates" },
+			{ label: "产品特性", href: story ? "#write" : "/#write" },
+			{ label: "ATS 体检", to: "/ats-checker" },
+			{ label: "开始制作", to: "/auth/register" },
+			{ label: "登录", to: "/auth/login" },
 		],
 	},
 	{
-		id: "resources",
-		title: t`Resources`,
+		id: "works",
+		title: "杨的工作台",
 		links: [
-			{ label: t`About`, href: "https://docs.rxresu.me/getting-started" },
-			{ label: t`Documentation`, href: "https://docs.rxresu.me" },
-			{ label: t`Changelog`, href: "https://docs.rxresu.me/changelog" },
-			{ label: t`Source code`, href: githubUrl },
-			{ label: t`Self-hosting`, href: "https://docs.rxresu.me/self-hosting/docker" },
+			{ label: "面试靶场", href: BRAND.siteUrl },
+			{ label: "简历杀毒", href: `${BRAND.siteUrl}/resume` },
+			{ label: "模拟面试", href: `${BRAND.siteUrl}/drill` },
+			{ label: "学习教程", href: `${BRAND.siteUrl}/lessons` },
+			{ label: "AI 设计作品", href: `${BRAND.siteUrl}/design` },
 		],
 	},
 	{
-		id: "community",
-		title: t`Community`,
+		id: "about",
+		title: "认识杨记",
 		links: [
-			{ label: t`Join Discord`, href: "https://discord.gg/jSVSJyWd2k" },
-			{ label: t`Subreddit`, href: "https://reddit.com/r/reactiveresume" },
-			{ label: t`Translations`, href: "https://crowdin.com/project/reactive-resume" },
-			{ label: t`Contact`, href: "mailto:amruth@rxresu.me" },
-			{ label: "LinkedIn", href: "https://www.linkedin.com/company/reactive-resume" },
-			{ label: "Amruth Pillai · X", href: "https://x.com/KingOKings" },
-			{ label: t`Report a bug`, href: `${githubUrl}/issues` },
+			{ label: "站长的主站", href: BRAND.siteUrl },
+			{ label: "怎么玩转靶场", href: `${BRAND.siteUrl}/how` },
+			{ label: "锦绣羊的来历", href: `${BRAND.siteUrl}/how#who` },
 		],
 	},
 	{
-		id: "legal",
-		title: t`Legal`,
+		id: "thanks",
+		title: "开源致谢",
 		links: [
-			{ label: t`Privacy policy`, href: "https://docs.rxresu.me/legal/privacy-policy" },
-			{ label: t`MIT License`, href: licenseUrl },
+			{ label: "Reactive Resume 上游", href: BRAND.upstreamUrl },
+			{ label: "本站定制源码", href: BRAND.sourceUrl },
+			{ label: "MIT 许可证", href: licenseUrl },
+			{ label: "自托管文档", href: "https://docs.rxresu.me/self-hosting/docker" },
 		],
 	},
 ];
@@ -75,20 +72,22 @@ function FooterLinkItem({ link }: { link: FooterLink }): ReactNode {
 		);
 	}
 	return (
-		<a href={link.href} className={linkClass}>
+		<a
+			href={link.href}
+			className={linkClass}
+			{...(link.href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})}
+		>
 			{link.label}
 		</a>
 	);
 }
 
 /**
- * 13 Footer: the promise once more, the links, then the desk the story was written at. Its objects lead back into
- * the page (the resume to Write, the glasses to Check, the letters to Share, the calendar to Prepare, the window to
- * Remember), and its lamp switches the theme.
+ * 13 Footer: 杨记简历的落款——锦绣羊图标、字标、朱印与三栏个人导航，最后接上故事结尾的书桌。
+ * Its objects lead back into the page (the resume to Write, the glasses to Check, the letters to Share, the calendar to Prepare, the window to Remember), and its lamp switches the theme.
  */
 export function LandingFooter({ languagePicker }: LanguagePickerProps) {
 	const story = !languagePicker;
-	const headline = getHeadline();
 
 	return (
 		<footer
@@ -96,29 +95,44 @@ export function LandingFooter({ languagePicker }: LanguagePickerProps) {
 			className={cn("relative overflow-hidden border-t border-line", !story && "pb-12")}
 		>
 			<div className="relative z-1 mx-auto grid max-w-[1440px] gap-x-12 gap-y-14 px-(--gutter) pt-20 min-[1000px]:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-				<div className="flex min-w-0 flex-col items-start gap-5">
-					<img
-						loading="lazy"
-						src="/logo/light.svg"
-						alt="Reactive Resume"
-						width={140}
-						height={140}
-						className="-ms-[18px] -mt-[22px] -mb-[22px] size-[140px] dark:hidden"
-					/>
-					<img
-						loading="lazy"
-						src="/logo/dark.svg"
-						alt="Reactive Resume"
-						width={140}
-						height={140}
-						className="-ms-[18px] -mt-[22px] -mb-[22px] hidden size-[140px] dark:block"
-					/>
-					<p className="font-display text-[clamp(30px,3vw,46px)] leading-[1.06] tracking-[-.01em] text-balance text-ink">
-						<span className="block">{headline[0]}</span>
-						<em className="block text-accent-text">{headline[1]}</em>
-						<span className="block">
-							{headline[2]} <em className="text-accent-text">{headline[3]}</em>
-						</span>
+				<div className="flex min-w-0 flex-col items-start gap-4">
+					<div className="flex items-center gap-4">
+						<img
+							loading="lazy"
+							src="/logo/light.svg"
+							alt={`${BRAND.cn} 中国传统锦绣羊图标`}
+							width={96}
+							height={96}
+							className="size-[96px] rounded-[22px] shadow-e2 ring-1 ring-black/5 dark:hidden"
+						/>
+						<img
+							loading="lazy"
+							src="/logo/dark.svg"
+							alt=""
+							width={96}
+							height={96}
+							className="hidden size-[96px] rounded-[22px] shadow-e2 ring-1 ring-white/10 dark:block"
+						/>
+						<div className="flex flex-col gap-2">
+							<span className="font-brand text-[clamp(34px,3.4vw,48px)] leading-none text-ink">{BRAND.cn}</span>
+							<span className="font-mono text-[11px] tracking-[.22em] text-ink-3">{BRAND.en}</span>
+						</div>
+						<BrandSeal className="size-10 -translate-y-3" />
+					</div>
+					<p className="font-display text-[clamp(22px,2.2vw,30px)] leading-[1.25] text-accent-text italic">
+						{BRAND.tagline}。
+					</p>
+					<p className="max-w-[34em] font-ui text-sm leading-relaxed text-ink-2">
+						{BRAND.cn}由 <b className="font-semibold text-ink">{BRAND.author}</b> 独立设计、开发并维护：底子是开源的
+						Reactive Resume
+						原版，外观换成了中国传统锦绣羊与朱砂印。免费、无广告、无付费墙，简历数据只存在你自己的账号里。
+					</p>
+					<p className="flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-[13px] text-ink-3">
+						<a href={BRAND.siteUrl} target="_blank" rel="noopener" className={cn(linkClass, "text-ink-2")}>
+							{BRAND.site} ↗
+						</a>
+						<span aria-hidden="true">·</span>
+						<span>{BRAND.author} 出品</span>
 					</p>
 				</div>
 
@@ -144,21 +158,32 @@ export function LandingFooter({ languagePicker }: LanguagePickerProps) {
 				</div>
 			</div>
 
-			<div className="relative z-1 mx-auto mt-16 flex max-w-[1440px] flex-wrap items-center justify-between gap-x-6 gap-y-2 px-(--gutter) font-ui text-[13px] leading-normal text-ink-3">
-				{/* Narrow enough to wrap into two balanced lines in any language, without splitting the translation. */}
-				<p className="max-w-[20ch] text-balance">{t`By the community, for the community.`}</p>
+			<div className="relative z-1 mx-auto mt-16 flex max-w-[1440px] flex-wrap items-center justify-between gap-x-6 gap-y-2 border-t border-line px-(--gutter) pt-5 font-ui text-[13px] leading-normal text-ink-3">
+				<p className="flex flex-wrap items-center gap-2 text-balance">
+					<span>© 2026 {BRAND.cn}</span>
+					<span aria-hidden="true">·</span>
+					<span>由 {BRAND.author} 独立设计与维护</span>
+				</p>
 				<p className="flex flex-wrap items-center gap-x-4 gap-y-1">
 					<LanguageDoorway languagePicker={languagePicker} className={cn("gap-1.5", linkClass)} />
 					<span>
-						<Trans>
-							Licensed under{" "}
-							<a
-								href={licenseUrl}
-								className="text-accent-text underline underline-offset-[3px] transition-colors hover:text-accent-hover"
-							>
-								MIT
-							</a>
-						</Trans>
+						基于开源{" "}
+						<a
+							href={BRAND.upstreamUrl}
+							target="_blank"
+							rel="noopener"
+							className="text-accent-text underline underline-offset-[3px] transition-colors hover:text-accent-hover"
+						>
+							Reactive Resume
+						</a>
+						（
+						<a
+							href={licenseUrl}
+							className="text-accent-text underline underline-offset-[3px] transition-colors hover:text-accent-hover"
+						>
+							MIT
+						</a>
+						）二次定制
 					</span>
 					<span className="font-mono text-xs">v{__APP_VERSION__}</span>
 				</p>
@@ -194,7 +219,7 @@ const spotStyle = ([left, top, width, height]: DeskSpot["box"]): CSSProperties =
 
 const spotClass = "group/spot absolute rounded-lg outline-none max-[700px]:hidden";
 const spotWashClass =
-	"absolute inset-0 rounded-lg outline-[1.5px] outline-transparent transition-[background-color,outline-color] duration-standard outline-solid group-hover/spot:bg-[oklch(0.5_0.1_150/0.08)] group-hover/spot:outline-accent group-focus-visible/spot:bg-[oklch(0.5_0.1_150/0.08)] group-focus-visible/spot:outline-accent";
+	"absolute inset-0 rounded-lg outline-[1.5px] outline-transparent transition-[background-color,outline-color] duration-standard outline-solid group-hover/spot:bg-[oklch(0.5_0.15_30/0.08)] group-hover/spot:outline-accent group-focus-visible/spot:bg-[oklch(0.5_0.15_30/0.08)] group-focus-visible/spot:outline-accent";
 const spotLabelClass =
 	"pointer-events-none absolute bottom-[calc(100%+8px)] left-1/2 flex -translate-x-1/2 translate-y-1 items-center gap-1.5 rounded-sm bg-ink px-2 py-1 font-ui text-xs font-medium whitespace-nowrap text-bg opacity-0 shadow-e2 transition-[opacity,translate] duration-standard ease-enter group-hover/spot:translate-y-0 group-hover/spot:opacity-100 group-focus-visible/spot:translate-y-0 group-focus-visible/spot:opacity-100";
 

@@ -1825,7 +1825,7 @@ msgstr "{stage} · 尚未投递"
 
 #: src/features/homepage/header.tsx
 msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, other {在 GitHub 上为 Reactive Resume 加星，# 颗星}}"
+msgstr "{stars, plural, other {在 GitHub 上为 杨记简历 加星，# 颗星}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2128,7 +2128,7 @@ msgstr "A 接受而 R 拒绝焦点编辑。 ↑ 和 ↓ 在编辑之间移动。
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "这封信的备份。作为信件导入回 Reactive Resume。"
+msgstr "这封信的备份。作为信件导入回 杨记简历。"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2144,7 +2144,7 @@ msgstr "长度舒适，适合一页纸。"
 
 #: src/features/resume/share/download-tab.tsx
 msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "完整备份。可重新导入 Reactive Resume。"
+msgstr "完整备份。可重新导入 杨记简历。"
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2457,7 +2457,7 @@ msgstr "说出来大约 90 秒"
 
 #: src/features/settings/root.tsx
 msgid "About Reactive Resume"
-msgstr "关于 Reactive Resume"
+msgstr "关于 杨记简历"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -4412,7 +4412,7 @@ msgstr "浏览免费的简历模板，比较一栏和两栏布局，并下载示
 
 #: src/features/homepage/hero.tsx
 msgid "Build a professional resume, download it as PDF or Word, and manage your job search in one place. Free templates, no ads, no paywall."
-msgstr "制作一份专业的简历，将其下载为 PDF 或 Microsoft Word，然后在一个地方管理您的求职。免费模板，无广告，无付费专区。"
+msgstr "杨记简历：一针一线，把你的经历绣成锦绣前程。免费模板，支持 PDF / Word 导出，无广告、无付费墙。"
 
 #: src/features/homepage/marketing-layout.tsx
 #: src/features/homepage/ui.tsx
@@ -4500,7 +4500,7 @@ msgstr "按功能。"
 #: src/features/auth/email-text.ts
 #: src/features/homepage/footer.tsx
 msgid "By the community, for the community."
-msgstr "由社群贡献，为社群服务。"
+msgstr "杨 独立设计 · 为认真找工作的你而做。"
 
 #: src/features/career/today.tsx
 #: src/routes/dashboard/applications/index.tsx
@@ -6365,7 +6365,7 @@ msgstr "无法提出这些编辑：{0}"
 
 #: src/libs/error-message.ts
 msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "无法连接 Reactive Resume。请检查您的网络连接，然后重试。"
+msgstr "无法连接 杨记简历。请检查您的网络连接，然后重试。"
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8168,7 +8168,7 @@ msgstr "编辑访谈..."
 
 #: src/features/ats-checker/checker.tsx
 msgid "Edit it in Reactive Resume"
-msgstr "在 Reactive Resume 中编辑"
+msgstr "在 杨记简历 中编辑"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8661,7 +8661,7 @@ msgstr "正好是最低要求"
 
 #: src/features/homepage/sections.tsx
 msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "与社区交流简历反馈、提出问题，并一起打造 Reactive Resume。"
+msgstr "把简历反馈、疑问和建议直接告诉我，一起把 杨记简历 打磨得更好用。"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9270,7 +9270,7 @@ msgstr "适用于要求 Word 的招聘门户和招聘人员。布局更简单。
 
 #: src/features/auth/email-text.ts
 msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "为了安全，请只使用 Reactive Resume 发送的邮件中的链接。"
+msgstr "为了安全，请只使用 杨记简历 发送的邮件中的链接。"
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9348,11 +9348,11 @@ msgstr "通过“{0}”找到 · 职位公告检查于 {1}"
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "找到的职位公告链接由 Reactive Resume 及被读取的网站读取。"
+msgstr "找到的职位公告链接由 杨记简历 及被读取的网站读取。"
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "找到的职位公告链接由 Reactive Resume 读取，必要时还会由 {reader} 及被读取的网站读取。阅读器可能会收费。"
+msgstr "找到的职位公告链接由 杨记简历 读取，必要时还会由 {reader} 及被读取的网站读取。阅读器可能会收费。"
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9368,7 +9368,7 @@ msgstr "免费 ATS 简历检查器"
 
 #: src/libs/seo.ts
 msgid "Free resume builder with PDF & Word downloads"
-msgstr "免费简历生成器，可下载 PDF 和 Microsoft Word"
+msgstr "免费在线简历工坊 · 一针一线绣出锦绣前程"
 
 #: src/libs/seo.ts
 msgid "Free resume templates with PDF examples"
@@ -9389,7 +9389,7 @@ msgstr "自由形式"
 
 #: src/libs/seo.ts
 msgid "Free, open-source resume builder. Create, update, and share your resume, with PDF and Word downloads, no ads and no paywall."
-msgstr "免费、开源的简历制作工具。创建、更新和分享您的简历，支持 PDF 和 Word 下载，无广告，无付费限制。"
+msgstr "杨记简历：一针一线，把你的经历绣成锦绣前程。免费、开源的在线简历工坊，支持 PDF 和 Word 导出，无广告、无付费墙。"
 
 #: src/features/auth/pages/login.tsx
 msgid "Free, with no ads and no paywall"
@@ -9632,7 +9632,7 @@ msgstr "转到仪表板"
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
 msgid "Go to Reactive Resume"
-msgstr "前往 Reactive Resume"
+msgstr "前往 杨记简历"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9648,7 +9648,7 @@ msgstr "发布后将在 {0} 上线。"
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
 msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "祝你好运。 Reactive Resume 保持免费，因为有人捐款。"
+msgstr "祝你好运。 杨记简历 保持免费，因为有人捐款。"
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10495,7 +10495,7 @@ msgstr "录用条件中包含股权吗？"
 
 #: src/features/homepage/faq.tsx
 msgid "Is Reactive Resume really free?"
-msgstr "Reactive Resume真的免费吗？"
+msgstr "杨记简历真的免费吗？"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11476,11 +11476,11 @@ msgstr "关联一项事实以练习此故事"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume (recommended)"
-msgstr "关联 Reactive Resume（推荐）"
+msgstr "关联 杨记简历（推荐）"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "关联一份 Reactive Resume 简历，即可针对每项要求进行匹配度检查并定制简历。"
+msgstr "关联一份 杨记简历 简历，即可针对每项要求进行匹配度检查并定制简历。"
 
 #: src/features/resume/editor/write/custom-fields.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11877,11 +11877,11 @@ msgstr "已将 {1} 个中的 {0} 个设为公开。求职信没有公开链接�
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume"
-msgstr "使用 Reactive Resume 制作"
+msgstr "使用 杨记简历 制作"
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume, free and open source"
-msgstr "使用Reactive Resume制作，免费开源"
+msgstr "使用杨记简历制作，免费开源"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -14829,7 +14829,7 @@ msgstr "PDF、JSON 和 LinkedIn 文件无需它即可在此设备上导入。"
 
 #: src/features/homepage/faq.tsx
 msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word （DOCX), Markdown 和 JSON。这 JSON 出口进口回到任何 Reactive Resume，包括您自己托管的数据，因此您的数据永远不会被锁定。"
+msgstr "PDF, Word （DOCX), Markdown 和 JSON。这 JSON 出口进口回到任何 杨记简历，包括您自己托管的数据，因此您的数据永远不会被锁定。"
 
 #: src/features/documents/drop-to-import.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15770,15 +15770,15 @@ msgstr "Re: 高级产品设计师"
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
 msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgstr "杨记简历 {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
 msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume 基于 MIT 许可证开源。Amruth Pillai 和贡献者社区维护着它的运转，捐赠用于支付托管和开发费用。没有付费版本。"
+msgstr "杨记简历由杨独立设计维护，底层基于 Amruth Pillai 与社区贡献的开源项目 Reactive Resume（MIT）。本站免费、无广告、无付费墙。"
 
 #: src/features/settings/preferences.tsx
 msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume 由志愿者翻译。"
+msgstr "杨记简历的界面基于开源 Reactive Resume 的多语言支持。"
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -18579,7 +18579,7 @@ msgstr "展开"
 
 #: src/features/resume/share/share-panel.tsx
 msgid "Show “Made with Reactive Resume”"
-msgstr "显示“使用 Reactive Resume 制作”"
+msgstr "显示“使用 杨记简历 制作”"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -19267,7 +19267,7 @@ msgstr "标准章节标题"
 
 #: src/features/homepage/header.tsx
 msgid "Star Reactive Resume on GitHub"
-msgstr "GitHub 上的明星 Reactive Resume"
+msgstr "GitHub 上的明星 杨记简历"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20933,7 +20933,7 @@ msgstr "此文件不是可读取的图片。请选择 PNG、JPEG、WebP 或 GIF 
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "无法导入此文件类型。使用 PDF、Word、Reactive Resume 或 JSON Resume 文件，或 LinkedIn 导出 (.zip)。"
+msgstr "无法导入此文件类型。使用 PDF、Word、杨记简历 或 JSON Resume 文件，或 LinkedIn 导出 (.zip)。"
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20965,7 +20965,7 @@ msgstr "这不是简历常用的页面尺寸。"
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "此 JSON 不是 Reactive Resume 或 JSON Resume 文件。"
+msgstr "此 JSON 不是 杨记简历 或 JSON Resume 文件。"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21469,7 +21469,7 @@ msgstr "跟踪你正在申请的职位并关联已发送的简历。"
 
 #: src/features/applications/components/insights-view.tsx
 msgid "Tracked using Reactive Resume"
-msgstr "使用 Reactive Resume 跟踪"
+msgstr "使用 杨记简历 跟踪"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21737,7 +21737,7 @@ msgstr "两份录用通知，各有自己的货币和薪酬周期。"
 
 #: src/features/auth/layout.tsx
 msgid "Two resumes made with Reactive Resume"
-msgstr "使用 Reactive Resume 制作的两份简历"
+msgstr "使用 杨记简历 制作的两份简历"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -23493,11 +23493,11 @@ msgstr "可以。您追踪的每个职位都有自己的工作区：对照职位
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "是的。导入 PDF、LinkedIn 数据导出、JSON Resume 文件或 Reactive Resume 导出，然后从中断处继续。设置 AI 提供商后，Word 文档也可以工作。"
+msgstr "是的。导入 PDF、LinkedIn 数据导出、JSON Resume 文件或 杨记简历 导出，然后从中断处继续。设置 AI 提供商后，Word 文档也可以工作。"
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "是的。 Reactive Resume 在 MIT License 下开源，并作为 Docker 映像提供，因此它可以在您自己的服务器上运行，并具有您自己的数据库和存储。"
+msgstr "是的。 杨记简历 在 MIT License 下开源，并作为 Docker 映像提供，因此它可以在您自己的服务器上运行，并具有您自己的数据库和存储。"
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"

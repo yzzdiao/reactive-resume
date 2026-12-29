@@ -1825,7 +1825,7 @@ msgstr "{stage} · még nincs beadva"
 
 #: src/features/homepage/header.tsx
 msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, one {Csillagozd a Reactive Resume-ot a GitHubon, # csillag} other {Csillagozd a Reactive Resume-ot a GitHubon, # csillag}}"
+msgstr "{stars, plural, one {Csillagozd a Yang’s Resume-ot a GitHubon, # csillag} other {Csillagozd a Yang’s Resume-ot a GitHubon, # csillag}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2128,7 +2128,7 @@ msgstr "A elfogadja és R elutasítja a fókuszált szerkesztést. ↑ és ↓ v
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "A levél biztonsági másolata. Levélként importálja vissza a Reactive Resume-ba."
+msgstr "A levél biztonsági másolata. Levélként importálja vissza a Yang’s Resume-ba."
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2144,7 +2144,7 @@ msgstr "Kényelmes hosszúságú, egy oldalon elfér."
 
 #: src/features/resume/share/download-tab.tsx
 msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "Teljes biztonsági mentés. Visszaimportálható a Reactive Resume-ba."
+msgstr "Teljes biztonsági mentés. Visszaimportálható a Yang’s Resume-ba."
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2457,7 +2457,7 @@ msgstr "Kimondva kb. 90 másodperc"
 
 #: src/features/settings/root.tsx
 msgid "About Reactive Resume"
-msgstr "A Reactive Resume-ről"
+msgstr "A Yang’s Resume-ről"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -6365,7 +6365,7 @@ msgstr "Nem sikerült javasolni ezeket a módosításokat: {0}"
 
 #: src/libs/error-message.ts
 msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "A Reactive Resume nem elérhető. Ellenőrizd az internetkapcsolatot, majd próbáld újra."
+msgstr "A Yang’s Resume nem elérhető. Ellenőrizd az internetkapcsolatot, majd próbáld újra."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8168,7 +8168,7 @@ msgstr "Interjú szerkesztése…"
 
 #: src/features/ats-checker/checker.tsx
 msgid "Edit it in Reactive Resume"
-msgstr "Szerkeszd meg a Reactive Resume-ban"
+msgstr "Szerkeszd meg a Yang’s Resume-ban"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8661,7 +8661,7 @@ msgstr "Pontosan a minimum"
 
 #: src/features/homepage/sections.tsx
 msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "Cserélj visszajelzést önéletrajzokról, tegyél fel kérdéseket, és formáld a Reactive Resume-ot a közösséggel együtt."
+msgstr "Cserélj visszajelzést önéletrajzokról, tegyél fel kérdéseket, és formáld a Yang’s Resume-ot a közösséggel együtt."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9270,7 +9270,7 @@ msgstr "Olyan portálokhoz és toborzókhoz, amelyek Wordöt kérnek. Egyszerűb
 
 #: src/features/auth/email-text.ts
 msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "A biztonság érdekében csak a Reactive Resume által küldött e-mailekben lévő linkeket használd."
+msgstr "A biztonság érdekében csak a Yang’s Resume által küldött e-mailekben lévő linkeket használd."
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9348,11 +9348,11 @@ msgstr "Találat erre: „{0}” · álláshirdetés ellenőrizve: {1}"
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "A talált hirdetés-linkek elolvasásra kerülnek a Reactive Resume és az olvasott oldalak által."
+msgstr "A talált hirdetés-linkek elolvasásra kerülnek a Yang’s Resume és az olvasott oldalak által."
 
 #: src/libs/orpc/ai-consent.ts
 msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "A talált hirdetés-linkek elolvasásra kerülnek a Reactive Resume és szükség esetén a(z) {reader} és az olvasott oldalak által. Az olvasás díjköteles lehet."
+msgstr "A talált hirdetés-linkek elolvasásra kerülnek a Yang’s Resume és szükség esetén a(z) {reader} és az olvasott oldalak által. Az olvasás díjköteles lehet."
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9632,7 +9632,7 @@ msgstr "Tovább az irányítópultra"
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
 msgid "Go to Reactive Resume"
-msgstr "Ugrás a Reactive Resume oldalára"
+msgstr "Ugrás a Yang’s Resume oldalára"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9648,7 +9648,7 @@ msgstr "Elérhető lesz itt: {0}, ha közzéteszed."
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
 msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "Sok sikert odakint. A Reactive Resume ingyenes marad, mert az emberek beszállnak."
+msgstr "Sok sikert odakint. A Yang’s Resume ingyenes marad, mert az emberek beszállnak."
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10495,7 +10495,7 @@ msgstr "Része az ajánlatnak a részesedés?"
 
 #: src/features/homepage/faq.tsx
 msgid "Is Reactive Resume really free?"
-msgstr "A Reactive Resume valóban ingyenes?"
+msgstr "A Yang’s Resume valóban ingyenes?"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11476,11 +11476,11 @@ msgstr "Kapcsolj egy tényt a történet gyakorlásához"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume (recommended)"
-msgstr "Reactive Resume összekapcsolása (ajánlott)"
+msgstr "Yang’s Resume összekapcsolása (ajánlott)"
 
 #: src/features/applications/components/application-form-sheet.tsx
 msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "Csatolj egy Reactive Resume önéletrajzt az egyes követelményekkel szembeni illeszkedés-ellenőrzéshez és testreszabáshoz."
+msgstr "Csatolj egy Yang’s Resume önéletrajzt az egyes követelményekkel szembeni illeszkedés-ellenőrzéshez és testreszabáshoz."
 
 #: src/features/resume/editor/write/custom-fields.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11877,11 +11877,11 @@ msgstr "{0}/{1} nyilvános lett. A leveleknek nincs nyilvános linkje, a zárolt
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume"
-msgstr "Készült a Reactive Resume-mal"
+msgstr "Készült a Yang’s Resume-mal"
 
 #: src/features/resume/share/web-page-text.ts
 msgid "Made with Reactive Resume, free and open source"
-msgstr "Reactive Resume-val készült, ingyenes és nyílt forráskódú"
+msgstr "Yang’s Resume-val készült, ingyenes és nyílt forráskódú"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -14829,7 +14829,7 @@ msgstr "A PDF, JSON és LinkedIn fájlok nélküle is importálhatók ezen az es
 
 #: src/features/homepage/faq.tsx
 msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word (DOCX), Markdown és JSON. A JSON exportál vissza bármilyen Reactive Resume-ba, beleértve azt is, amelyet Ön maga tárol, így az adatok soha nem lesznek zárolva."
+msgstr "PDF, Word (DOCX), Markdown és JSON. A JSON exportál vissza bármilyen Yang’s Resume-ba, beleértve azt is, amelyet Ön maga tárol, így az adatok soha nem lesznek zárolva."
 
 #: src/features/documents/drop-to-import.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15770,15 +15770,15 @@ msgstr "Re: Senior termékdizájner"
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
 msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgstr "Yang’s Resume {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
 msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "A Reactive Resume nyílt forráskódú, MIT licenc alatt. Amruth Pillai és a közreműködők közössége tartja életben, az adományok pedig fedezik a tárhelyet és a fejlesztést. Nincs fizetős csomag."
+msgstr "A Yang’s Resume nyílt forráskódú, MIT licenc alatt. Amruth Pillai és a közreműködők közössége tartja életben, az adományok pedig fedezik a tárhelyet és a fejlesztést. Nincs fizetős csomag."
 
 #: src/features/settings/preferences.tsx
 msgid "Reactive Resume is translated by volunteers."
-msgstr "A Reactive Resume-ot önkéntesek fordítják."
+msgstr "A Yang’s Resume-ot önkéntesek fordítják."
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -18579,7 +18579,7 @@ msgstr "Megjelenítés"
 
 #: src/features/resume/share/share-panel.tsx
 msgid "Show “Made with Reactive Resume”"
-msgstr "„Reactive Resume-val készült” megjelenítése"
+msgstr "„Yang’s Resume-val készült” megjelenítése"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -19267,7 +19267,7 @@ msgstr "Szabványos szakaszcímek"
 
 #: src/features/homepage/header.tsx
 msgid "Star Reactive Resume on GitHub"
-msgstr "Star Reactive Resume a GitHub-n"
+msgstr "Star Yang’s Resume a GitHub-n"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20933,7 +20933,7 @@ msgstr "Ez a fájl nem olvasható kép. Válassz PNG, JPEG, WebP vagy GIF fotót
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "Ez a fájltípus nem importálható. Használjon PDF, Word, Reactive Resume vagy JSON Resume fájlt vagy LinkedIn exportálást (.zip)."
+msgstr "Ez a fájltípus nem importálható. Használjon PDF, Word, Yang’s Resume vagy JSON Resume fájlt vagy LinkedIn exportálást (.zip)."
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20965,7 +20965,7 @@ msgstr "Ez nem egy megszokott önéletrajz-oldalméret."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "Ez a JSON nem Reactive Resume- vagy JSON Resume-fájl."
+msgstr "Ez a JSON nem Yang’s Resume- vagy JSON Resume-fájl."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21469,7 +21469,7 @@ msgstr "Kövesd nyomon az állást, amelyre jelentkezel, és kapcsold hozzá az 
 
 #: src/features/applications/components/insights-view.tsx
 msgid "Tracked using Reactive Resume"
-msgstr "Követve a Reactive Resume-mal"
+msgstr "Követve a Yang’s Resume-mal"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21737,7 +21737,7 @@ msgstr "Két ajánlat, mindegyik a saját pénznemében és fizetési időszaká
 
 #: src/features/auth/layout.tsx
 msgid "Two resumes made with Reactive Resume"
-msgstr "Két önéletrajz, a Reactive Resume-mal készítve"
+msgstr "Két önéletrajz, a Yang’s Resume-mal készítve"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -23493,11 +23493,11 @@ msgstr "Igen. Minden követett állás saját munkateret kap: ellenőrizd az ill
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "Igen. Importáljon egy PDF, egy LinkedIn adatexportálást, egy JSON Resume fájlt vagy egy Reactive Resume exportálást, majd folytassa onnan, ahol abbahagyta. A mesterséges intelligencia szolgáltató beállítása esetén a Word dokumentumok is működnek."
+msgstr "Igen. Importáljon egy PDF, egy LinkedIn adatexportálást, egy JSON Resume fájlt vagy egy Yang’s Resume exportálást, majd folytassa onnan, ahol abbahagyta. A mesterséges intelligencia szolgáltató beállítása esetén a Word dokumentumok is működnek."
 
 #: src/features/homepage/faq.tsx
 msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "Igen. A Reactive Resume nyílt forráskódú a MIT License alatt, és Docker lemezképként kerül szállításra, így a saját szerverén fut saját adatbázisával és tárhelyével."
+msgstr "Igen. A Yang’s Resume nyílt forráskódú a MIT License alatt, és Docker lemezképként kerül szállításra, így a saját szerverén fut saját adatbázisával és tárhelyével."
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"
