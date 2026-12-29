@@ -62,7 +62,8 @@ export const localeSchema = z.enum([
 
 export type Locale = z.infer<typeof localeSchema>;
 
-export const defaultLocale: Locale = "en-US";
+// 杨记简历面向中文用户：默认语言设为简体中文（上游为 en-US）
+export const defaultLocale: Locale = "zh-CN";
 
 export function isLocale(value: unknown): value is Locale {
 	return localeSchema.safeParse(value).success;

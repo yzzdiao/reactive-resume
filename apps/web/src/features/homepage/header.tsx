@@ -54,7 +54,7 @@ export function LandingHeader({ languagePicker }: LanguagePickerProps) {
 					height={32}
 					className={cn("hidden size-[32px] rounded-[7px] dark:block", night && "block")}
 				/>
-				<span className="font-brand hidden text-[19px] leading-none sm:inline">{BRAND.cn}</span>
+				<span className="font-brand text-[17px] leading-none whitespace-nowrap sm:text-[19px]">{BRAND.cn}</span>
 				<BrandSeal className="hidden size-[22px] sm:block" />
 			</a>
 
