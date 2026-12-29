@@ -1,15 +1,20 @@
 # syntax=docker/dockerfile:1.20
 
-# Base image only; pnpm self-manages to the `packageManager` version in package.json.
-ARG PNPM_VERSION=12.14.0
+# fork 改动：官方用 ghcr.io/pnpm/pnpm 基础镜像，国内服务器拉 ghcr 极慢；改用 docker.io 的 node 镜像并在其中装 pnpm，
+# 同时把 npm registry 指向 npmmirror 加速依赖安装。其余构建步骤与上游保持一致。
+ARG PNPM_VERSION=12.31.0
 ARG NODE_VERSION=26
 
-FROM ghcr.io/pnpm/pnpm:${PNPM_VERSION} AS deps
+FROM node:${NODE_VERSION}-slim AS deps
 
+ARG PNPM_VERSION
 ARG NODE_VERSION
-ENV VP_GIT_HOOKS=0
+ENV VP_GIT_HOOKS=0 \
+    npm_config_registry=https://registry.npmmirror.com
 
-RUN pnpm runtime set node ${NODE_VERSION} -g --config.store-dir=/pnpm/runtime-store
+RUN npm install -g pnpm@${PNPM_VERSION} --registry=https://registry.npmmirror.com \
+ && pnpm config set registry https://registry.npmmirror.com \
+ && node -v && pnpm -v
 
 WORKDIR /app
 
