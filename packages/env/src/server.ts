@@ -143,6 +143,24 @@ export const env = createEnv({
 			.refine((value) => process.env.NODE_ENV !== "production" || value.length >= 32, {
 				message: "AUTH_SECRET must be at least 32 characters in production. Generate one with openssl rand -hex 32.",
 			}),
+		// 主站与简历工坊统一登录（gatsbyzz.site 定制）：设置后 session cookie 带 Domain=.<domain>，
+		// 浏览器访问 gatsbyzz.site 与 resume.gatsbyzz.site 都会携带同一张会话票；不设则保持原 host-only 行为。
+		AUTH_COOKIE_DOMAIN: z
+			.string()
+			.trim()
+			.toLowerCase()
+			.regex(
+				/^(?=.{1,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$/,
+				"Use a host name such as gatsbyzz.site",
+			)
+			.optional(),
+		// 额外信任的 Origin（逗号分隔）：主站经 nginx 同源反代 /api/auth/* 后，Origin 是主站域名。
+		AUTH_EXTRA_TRUSTED_ORIGINS: commaList(
+			z
+				.string()
+				.trim()
+				.refine((value) => URL.canParse(value) && /^https?:\/\//.test(value), "Each origin must be an http(s) URL"),
+		),
 		BETTER_AUTH_API_KEY: z.string().min(1).optional(),
 		// Domain verification token from the OpenAI plugin portal, served at /.well-known/openai-apps-challenge.
 		OPENAI_APPS_CHALLENGE_TOKEN: z.string().trim().min(1).optional(),

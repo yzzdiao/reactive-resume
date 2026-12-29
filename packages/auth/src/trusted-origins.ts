@@ -1,5 +1,15 @@
-export function getTrustedOrigins(appUrl: string): string[] {
+export function getTrustedOrigins(appUrl: string, extraOrigins: string[] = []): string[] {
 	const trustedOrigins = new Set<string>();
+
+	// 额外信任源（如主站经 nginx 同源反代 /api/auth/*）；只接受合法 http(s) URL，取 origin 部分。
+	for (const raw of extraOrigins) {
+		try {
+			const origin = new URL(raw).origin;
+			if (origin.startsWith("http://") || origin.startsWith("https://")) trustedOrigins.add(origin);
+		} catch {
+			// ignore malformed values
+		}
+	}
 
 	if (process.env.NODE_ENV !== "production") {
 		trustedOrigins.add("http://localhost:3000");

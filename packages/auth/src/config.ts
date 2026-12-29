@@ -292,7 +292,7 @@ async function recordTrustedGrant(input: {
 		await db.update(schema.oauthConsent).set({ scopes, resources }).where(eq(schema.oauthConsent.id, existing.id));
 }
 
-const TRUSTED_ORIGINS = getTrustedOrigins(env.APP_URL);
+const TRUSTED_ORIGINS = getTrustedOrigins(env.APP_URL, env.AUTH_EXTRA_TRUSTED_ORIGINS);
 const accountUser = new AsyncLocalStorage<User>();
 const oauthProviderRateLimit = isRateLimitEnabled
 	? rateLimitConfig.betterAuth.oauthProvider
@@ -1078,6 +1078,8 @@ const getAuthConfig = () => {
 			database: { generateId, joins: true },
 			useSecureCookies: authBaseUrl.startsWith("https://"),
 			ipAddress: { ipAddressHeaders: ["X-Real-IP"] },
+			// 主站 + 简历工坊共享会话：仅在配置 AUTH_COOKIE_DOMAIN 时启用（默认 host-only，不影响其他自托管实例）。
+			...(env.AUTH_COOKIE_DOMAIN ? { crossSubDomainCookies: { enabled: true, domain: env.AUTH_COOKIE_DOMAIN } } : {}),
 		},
 
 		emailAndPassword: {

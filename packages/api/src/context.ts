@@ -31,7 +31,7 @@ export interface ORPCContext {
 	rpcItemAccountId?: string;
 }
 
-const TRUSTED_ORIGINS = getTrustedOrigins(env.APP_URL);
+const TRUSTED_ORIGINS = getTrustedOrigins(env.APP_URL, env.AUTH_EXTRA_TRUSTED_ORIGINS);
 // Public pages on the alias call the same API, including when incidental cookies are present.
 if (env.APP_ALIAS_URL) TRUSTED_ORIGINS.push(new URL(env.APP_ALIAS_URL).origin);
 const fullPermissions: readonly RequestPermission[] = ["read", "write", "delete"];
